@@ -32,7 +32,7 @@
    "neighborhood": "Stiles Point",
    "original_price": 799999,
    "pct": 78,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261205165610164176000000.jpg",
    "price": 799999,
    "price_history": [
     {
@@ -117,7 +117,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 700000,
    "pct": 69,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261109194318810079000000.jpg",
    "price": 700000,
    "price_history": [
     {
@@ -202,7 +202,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 780000,
    "pct": 66,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261102151722013021000000.jpg",
    "price": 780000,
    "price_history": [
     {
@@ -287,7 +287,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 768900,
    "pct": 62,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20260728121336442232000000.jpg",
    "price": 768900,
    "price_history": [
     {
@@ -372,7 +372,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 735000,
    "pct": 56,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261005190713523188000000.jpg",
    "price": 735000,
    "price_history": [
     {
@@ -457,7 +457,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 795000,
    "pct": 54,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20260903120127835833000000.jpg",
    "price": 795000,
    "price_history": [
     {
@@ -542,7 +542,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 749000,
    "pct": 47,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261203234500040156000000.jpg",
    "price": 749000,
    "price_history": [
     {
@@ -627,7 +627,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 750000,
    "pct": 46,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20260812203422767126000000.jpg",
    "price": 750000,
    "price_history": [
     {
@@ -712,7 +712,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 648500,
    "pct": 42,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261008162824798844000000.jpg",
    "price": 648500,
    "price_history": [
     {
@@ -773,7 +773,7 @@
    "price_min": 400000,
    "sqft_min": 1800
   },
-  "last_attempt": "2026-12-12T15:57:56Z",
+  "last_attempt": "2026-12-12T16:01:01Z",
   "last_success": "2026-12-12T15:33:56Z",
   "log": [],
   "median_ppsf": 290,

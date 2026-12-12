@@ -1,0 +1,22 @@
+{
+  "price_min": 400000,
+  "price_max": 800000,
+  "beds_min": 4,
+  "sqft_min": 1800,
+  "property_types": ["Single Family"],
+  "zips": ["29412", "29439"],
+  "min_lot_sqft": 3000,
+  "missed_runs_before_removal": 2,
+  "boundary_note": "Coarse outline of James Island plus Folly Beach, used with the ZIP check to catch bad coordinates. Points are [latitude, longitude].",
+  "boundary": [
+    [32.775, -80.005], [32.772, -79.950], [32.760, -79.890], [32.700, -79.860],
+    [32.640, -79.880], [32.625, -79.990], [32.660, -80.025], [32.720, -80.030],
+    [32.760, -80.015]
+  ],
+  "search": {
+    "latitude": 32.705,
+    "longitude": -79.94,
+    "radius_miles": 6,
+    "price_ceiling_buffer": 1.1
+  }
+}

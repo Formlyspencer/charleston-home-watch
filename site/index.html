@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f5257">
+<title>Charleston Home Watch</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Charleston Home Watch</h1>
+    <p class="sub">James Island and Folly Beach, ranked for our family</p>
+    <p class="updated" id="updated">Loading…</p>
+  </div>
+</header>
+<main class="wrap">
+  <div id="alert" class="alert" hidden></div>
+  <section id="stats" class="stats" aria-label="Summary"></section>
+
+  <section class="toolbar" aria-label="Sort and filter">
+    <div class="views" role="tablist">
+      <button id="view-list" class="on" role="tab">List</button>
+      <button id="view-map" role="tab">Map</button>
+    </div>
+    <label>Sort
+      <select id="sort">
+        <option value="score">Best match</option>
+        <option value="price">Price, low to high</option>
+        <option value="ppsf">Price per sq ft</option>
+        <option value="sqft">Largest home</option>
+        <option value="lot">Largest lot</option>
+        <option value="year">Newest built</option>
+        <option value="dom">Newest listing</option>
+      </select>
+    </label>
+    <label>Area <select id="hood"><option value="">All areas</option></select></label>
+    <label>Flood <select id="flood"><option value="">Any zone</option></select></label>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <details class="settings" id="settings">
+    <summary>Adjust what matters most</summary>
+    <p class="hint">Move a slider to change how many points a category is worth. The list re-ranks straight away. Your settings stay on this device.</p>
+    <div id="sliders"></div>
+    <button id="reset" class="plain">Reset to defaults</button>
+  </details>
+
+  <p id="count" class="count"></p>
+  <section id="list" aria-label="Ranked homes"></section>
+  <section id="mapwrap" hidden><div id="map"></div></section>
+  <section id="gone" class="gone"></section>
+</main>
+<footer class="wrap foot">
+  <p id="criteria"></p>
+  <p>Listing data from RentCast. Flood zones from FEMA's National Flood Hazard Layer, checked at each home's map location; Zone X does not mean no flood risk, and a lender may still require insurance. Yards are scored from lot size until someone confirms them. Always check the official listing before acting.</p>
+</footer>
+<script src="vendor/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

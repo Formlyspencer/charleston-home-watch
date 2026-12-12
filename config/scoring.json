@@ -1,0 +1,24 @@
+{
+  "weights": {"neighborhood": 10, "price": 10, "yard": 5, "sqft": 5, "year": 5, "flood": 5},
+  "neighborhood": {
+    "default_name": "James Island (other)",
+    "default_points": 6,
+    "folly_beach_zip": "29439",
+    "folly_beach_points": 9,
+    "beach_bonus": {"latitude": 32.655, "longitude": -79.94, "within_miles": 3.5, "points": 1},
+    "areas_note": "Areas are approximate circles (centre and radius). Edit freely, or pin a single home in overrides.json.",
+    "areas": [
+      {"name": "Stiles Point", "latitude": 32.750, "longitude": -79.917, "radius_miles": 0.55, "points": 10},
+      {"name": "Harbor View", "latitude": 32.747, "longitude": -79.940, "radius_miles": 0.8, "points": 9},
+      {"name": "Riverland Terrace", "latitude": 32.759, "longitude": -79.990, "radius_miles": 0.5, "points": 4}
+    ]
+  },
+  "sqft_points": [[2400, 5], [2200, 4], [2000, 2], [1800, 1]],
+  "year_points": [[2020, 5], [2010, 4], [2000, 3], [1990, 2], [0, 1]],
+  "lot_points": [[15000, 5], [10890, 4], [8000, 3], [5000, 2], [0, 1]],
+  "yard_unknown_points": 1,
+  "flood_points": {
+    "X (unshaded)": 5, "X (shaded)": 4, "A": 2.5, "AE": 2.5, "AO": 2.5, "AH": 2.5,
+    "Coastal A": 1.5, "VE": 0.5, "Unverified": 1
+  }
+}

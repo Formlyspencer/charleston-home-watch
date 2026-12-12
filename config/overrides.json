@@ -1,0 +1,4 @@
+{
+  "_help": "Per-home corrections, keyed by street address exactly as shown on the site. Fields: exclude (true hides the home), exclude_reason, neighborhood, yard_verified (true/false), fenced (true/false), usable_yard_sqft, renovated_year, note.",
+  "homes": {}
+}

@@ -4,11 +4,10 @@
   "use strict";
   var CATS = [["neighborhood", "Location"], ["price", "Price & value"], ["yard", "Yard"],
               ["sqft", "Home size"], ["year", "Age"], ["flood", "Flood risk"]];
-  var FLAGS = [["new", "New this week"], ["drop", "Price reduced"], ["fav", "Favorites"],
-               ["tour", "Want to tour"], ["hidden", "Show hidden"]];
+  var FLAGS = [["new", "New this week"], ["drop", "Price reduced"], ["fav", "Favorites"]];
   var board = null, defaults = null, map = null, layer = null;
   var weights = read("chw.weights", null);
-  var mine = read("chw.mine", { fav: {}, hide: {}, tour: {}, notes: {} });
+  var mine = read("chw.mine", { fav: {} });
   var view = { sort: "score", hood: "", flood: "", flags: {}, mode: "list", open: {} };
 
   function read(key, fallback) {
@@ -52,6 +51,26 @@
     return age !== null && age <= 7;
   }
   function zone(h) { return (h.flood && h.flood.zone) || "Unverified"; }
+  /* Corner flag: first seen by the tracker in the last 24 hours and listed within
+     the week, or it rejoined the list in the last day. */
+  function justAdded(h) {
+    var listed = daysAgo(h.listed_date);
+    var seen = h.first_seen ? (Date.now() - new Date(h.first_seen).getTime()) / 3600000 : null;
+    if (seen !== null && seen <= 24 && listed !== null && listed <= 7) return true;
+    return !!(lastEvent(h, "now_qualifies", 1) || lastEvent(h, "back_on_market", 1));
+  }
+  function onMarket(h) {
+    var d = h.days_on_market;
+    if (d == null) return null;
+    if (d < 60) return d + (d === 1 ? " day" : " days") + " on market";
+    return Math.round(d / 30) + " months on market";
+  }
+  function match(h) {
+    var share = board.max ? h.myTotal / board.max : 0;
+    if (share >= 0.7) return ["Strong match", "strong"];
+    if (share >= 0.5) return ["Good match", "good"];
+    return ["Weaker match", "weak"];
+  }
 
   /* Re-score with the family's slider weights. Each category keeps its share of
      its maximum; only the number of points it is worth changes. */
@@ -87,13 +106,11 @@
       dom: function (a, b) { return (a.days_on_market == null ? 1e9 : a.days_on_market) - (b.days_on_market == null ? 1e9 : b.days_on_market); }
     };
     return board.homes.filter(function (h) {
-      if (mine.hide[h.street] && !view.flags.hidden) return false;
       if (view.hood && h.neighborhood !== view.hood) return false;
       if (view.flood && zone(h) !== view.flood) return false;
       if (view.flags["new"] && !isNew(h)) return false;
       if (view.flags.drop && !lastEvent(h, "price_drop", 30)) return false;
       if (view.flags.fav && !mine.fav[h.street]) return false;
-      if (view.flags.tour && !mine.tour[h.street]) return false;
       return true;
     }).sort(sorters[view.sort]);
   }
@@ -147,12 +164,23 @@
     [["Price per sq ft", money(h.price_per_sqft)], ["Year built", h.year_built || "Unknown"],
      ["Lot", h.lot_sqft == null ? "Unknown" : num(h.lot_sqft) + " sq ft (" + (h.lot_sqft / 43560).toFixed(2) + " ac)"],
      ["HOA", h.hoa_fee ? money(h.hoa_fee) + " per month" : "None reported"],
-     ["Listed", h.listed_date || "Unknown"], ["Days on market", h.days_on_market == null ? "Unknown" : h.days_on_market],
+     ["Listed", h.listed_date || "Unknown"], ["Time on market", h.days_on_market == null ? "Unknown" : h.days_on_market + " days"],
      ["MLS number", h.mls_number || "Unknown"], ["Listing office", h.listing_office || "Unknown"]
     ].forEach(function (row) {
       dl.appendChild(el("div", {}, [el("dt", { text: row[0] }), el("dd", { text: String(row[1]) })]));
     });
     box.appendChild(dl);
+
+    box.appendChild(el("h3", { text: "Location" }));
+    var mapBox = el("div", { "class": "gmap" });
+    var mapBtn = el("button", { "class": "btn", text: "Show map", on: function () {
+      if (mapBox.firstChild) { mapBox.textContent = ""; mapBtn.textContent = "Show map"; return; }
+      mapBox.appendChild(el("iframe", { src: "https://maps.google.com/maps?q=" + h.lat + "," + h.lon + "&z=16&output=embed",
+        loading: "lazy", title: "Map of " + h.street, referrerpolicy: "no-referrer-when-downgrade" }));
+      mapBtn.textContent = "Hide map";
+    } });
+    box.appendChild(mapBtn);
+    box.appendChild(mapBox);
 
     box.appendChild(el("h3", { text: "Yard" }));
     box.appendChild(el("p", { "class": "note", text: h.yard_verified
@@ -185,35 +213,29 @@
       link("FEMA flood map", "https://msc.fema.gov/portal/search?AddressQuery=" + q)
     ]));
 
-    box.appendChild(el("h3", { text: "Our notes (saved on this device only)" }));
-    var ta = el("textarea", { placeholder: "What did we think?" });
-    ta.value = mine.notes[h.street] || "";
-    ta.addEventListener("input", function () { mine.notes[h.street] = ta.value; write("chw.mine", mine); });
-    box.appendChild(ta);
-    if (h.user_note) box.appendChild(el("p", { "class": "note", text: "Shared note: " + h.user_note }));
-    box.appendChild(el("div", { "class": "actions" }, [
-      toggle("tour", h, "Want to tour", "Touring: yes"), toggle("hide", h, "Hide this home", "Hidden: tap to restore")
-    ]));
+    if (h.user_note) box.appendChild(el("p", { "class": "note", text: "Note: " + h.user_note }));
     return box;
   }
 
   function card(h) {
     var prev = h.original_price && h.original_price > h.price ? h.original_price : null;
-    var open = !!view.open[h.street];
-    var node = el("article", { "class": "card" + (mine.hide[h.street] ? " dim" : ""), id: "home-" + h.rank }, [
+    var open = !!view.open[h.street], fresh = justAdded(h), m = match(h);
+    var node = el("article", { "class": "card" + (fresh ? " fresh" : ""), id: "home-" + h.rank }, [
+      fresh ? el("div", { "class": "newflag", text: "New" }) : null,
       h.photo ? el("img", { "class": "photo", src: h.photo, alt: "Photo of " + h.street, loading: "lazy" }) : null,
       el("div", { "class": "body" }, [
         el("div", { "class": "head" }, [
           el("div", { "class": "rank", text: String(h.myRank), title: "Rank" }),
           el("div", { "class": "title" }, [el("h2", { text: h.street }),
             el("p", { text: h.neighborhood + " · " + (h.city || "") + " " + (h.zip || "") })]),
-          el("div", { "class": "score" }, [el("b", { text: h.myTotal.toFixed(1) }), el("span", { text: "of " + board.max })])
+          el("div", { "class": "match " + m[1], text: m[0] })
         ]),
         el("p", { "class": "price", text: money(h.price) }, []),
         el("p", { "class": "facts" }, [
           el("span", { text: h.beds + " bed" }), el("span", { text: h.baths + " bath" }),
           el("span", { text: num(h.sqft) + " sq ft" }), el("span", { text: acres(h.lot_sqft) }),
-          el("span", { text: h.year_built ? "Built " + h.year_built : "Year unknown" })
+          el("span", { text: h.year_built ? "Built " + h.year_built : "Year unknown" }),
+          onMarket(h) ? el("span", { text: onMarket(h) }) : null
         ]),
         el("div", { "class": "tags" }, tags(h)),
         el("p", { "class": "why", text: h.why }),
@@ -251,7 +273,7 @@
       var pop = el("div", { "class": "pop" }, [
         el("b", { text: h.street }), el("br"),
         el("span", { text: money(h.price) + " · " + h.beds + " bd · " + num(h.sqft) + " sq ft" }), el("br"),
-        el("span", { text: "Score " + h.myTotal.toFixed(1) + " of " + board.max + " · Flood " + zone(h) }), el("br"),
+        el("span", { text: match(h)[0] + " · Flood " + zone(h) }), el("br"),
         el("button", { "class": "btn main", text: "Open details", on: function () {
           view.mode = "list"; view.open[h.street] = true; draw();
           var target = $("home-" + h.rank);

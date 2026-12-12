@@ -1,0 +1,794 @@
+{
+ "homes": [
+  {
+   "address": "544 Fort Johnson Rd, Charleston, SC 29412",
+   "baths": 3,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 9,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": null,
+    "checked": "2026-12-12",
+    "sfha": false,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "X (unshaded)"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.744028,
+   "listed_date": "2026-12-04",
+   "listing_office": "Charleston Real Estate Group",
+   "lon": -79.912526,
+   "lot_sqft": 23522,
+   "mls_number": "26031947",
+   "neighborhood": "Stiles Point",
+   "original_price": 799999,
+   "pct": 78,
+   "photo": null,
+   "price": 799999,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 799999
+    }
+   ],
+   "price_per_sqft": 235,
+   "rank": 1,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone X (unshaded)",
+     "points": 5.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "Stiles Point (approximate area match)",
+     "points": 10.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$235 per sq ft",
+     "points": 5.0
+    },
+    "sqft": {
+     "max": 5,
+     "note": "3,400 sq ft",
+     "points": 5.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.54 acre lot",
+     "points": 5.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1952",
+     "points": 1.0
+    }
+   },
+   "sqft": 3400,
+   "street": "544 Fort Johnson Rd",
+   "total": 31.0,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on flood risk (FEMA zone X (unshaded)); weakest on age (Built 1952).",
+   "yard_verified": false,
+   "year_built": 1952,
+   "zip": "29412"
+  },
+  {
+   "address": "991 Clearspring Dr, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 32,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": null,
+    "checked": "2026-12-12",
+    "sfha": false,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "X (shaded)"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.69453,
+   "listed_date": "2026-11-11",
+   "listing_office": "EXP Realty LLC",
+   "lon": -79.963334,
+   "lot_sqft": 10019,
+   "mls_number": "26030425",
+   "neighborhood": "James Island (other)",
+   "original_price": 700000,
+   "pct": 69,
+   "photo": null,
+   "price": 700000,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 700000
+    }
+   ],
+   "price_per_sqft": 271,
+   "rank": 2,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone X (shaded)",
+     "points": 4.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other); close to Folly Beach",
+     "points": 7.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$271 per sq ft",
+     "points": 5.6
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,584 sq ft",
+     "points": 5.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.23 acre lot",
+     "points": 3.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 2004",
+     "points": 3.0
+    }
+   },
+   "sqft": 2584,
+   "street": "991 Clearspring Dr",
+   "total": 27.6,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on size (2,584 sq ft); weakest on price and value ($271 per sq ft).",
+   "yard_verified": false,
+   "year_built": 2004,
+   "zip": "29412"
+  },
+  {
+   "address": "1514 Grimball Rd Ext, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 41,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": 12.0,
+    "checked": "2026-12-12",
+    "sfha": true,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "AE"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.702989,
+   "listed_date": "2026-11-02",
+   "listing_office": "Realty One Group Coastal",
+   "lon": -79.959211,
+   "lot_sqft": 11326,
+   "mls_number": "26029718",
+   "neighborhood": "James Island (other)",
+   "original_price": 780000,
+   "pct": 66,
+   "photo": null,
+   "price": 780000,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 780000
+    }
+   ],
+   "price_per_sqft": 274,
+   "rank": 3,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone AE",
+     "points": 2.5
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other); close to Folly Beach",
+     "points": 7.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$274 per sq ft",
+     "points": 4.0
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,846 sq ft",
+     "points": 5.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.26 acre lot",
+     "points": 4.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 2018",
+     "points": 4.0
+    }
+   },
+   "sqft": 2846,
+   "street": "1514 Grimball Rd Ext",
+   "total": 26.5,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on size (2,846 sq ft); weakest on price and value ($274 per sq ft).",
+   "yard_verified": false,
+   "year_built": 2018,
+   "zip": "29412"
+  },
+  {
+   "address": "1617 Secessionville Rd, Charleston, SC 29412",
+   "baths": 3,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 136,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": 12.0,
+    "checked": "2026-12-12",
+    "sfha": true,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "AE"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.704027,
+   "listed_date": "2026-07-30",
+   "listing_office": "The Boulevard Company, LLC",
+   "lon": -79.95767,
+   "lot_sqft": 15682,
+   "mls_number": "26021712",
+   "neighborhood": "James Island (other)",
+   "original_price": 768900,
+   "pct": 62,
+   "photo": null,
+   "price": 768900,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 768900
+    }
+   ],
+   "price_per_sqft": 314,
+   "rank": 4,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone AE",
+     "points": 2.5
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$314 per sq ft",
+     "points": 2.3
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,450 sq ft",
+     "points": 5.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.36 acre lot",
+     "points": 5.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 2017",
+     "points": 4.0
+    }
+   },
+   "sqft": 2450,
+   "street": "1617 Secessionville Rd",
+   "total": 24.8,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on size (2,450 sq ft); weakest on price and value ($314 per sq ft).",
+   "yard_verified": false,
+   "year_built": 2017,
+   "zip": "29412"
+  },
+  {
+   "address": "601 Flint St, Charleston, SC 29412",
+   "baths": 3,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 67,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": 10.0,
+    "checked": "2026-12-12",
+    "sfha": true,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "AE"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.751081,
+   "listed_date": "2026-10-05",
+   "listing_office": "Opendoor Brokerage, LLC",
+   "lon": -79.97691,
+   "lot_sqft": 12632,
+   "mls_number": "26027593",
+   "neighborhood": "James Island (other)",
+   "original_price": 735000,
+   "pct": 56,
+   "photo": null,
+   "price": 735000,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 735000
+    }
+   ],
+   "price_per_sqft": 278,
+   "rank": 5,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone AE",
+     "points": 2.5
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$278 per sq ft",
+     "points": 3.9
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,640 sq ft",
+     "points": 5.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.29 acre lot",
+     "points": 4.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1986",
+     "points": 1.0
+    }
+   },
+   "sqft": 2640,
+   "street": "601 Flint St",
+   "total": 22.4,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on size (2,640 sq ft); weakest on age (Built 1986).",
+   "yard_verified": false,
+   "year_built": 1986,
+   "zip": "29412"
+  },
+  {
+   "address": "1504 Clark Sound Cir, Charleston, SC 29412",
+   "baths": 3.5,
+   "beds": 5,
+   "city": "Charleston",
+   "days_on_market": 101,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": null,
+    "checked": "2026-12-12",
+    "sfha": false,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "X (shaded)"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.72927,
+   "listed_date": "2026-09-03",
+   "listing_office": "Tabby Realty LLC",
+   "lon": -79.932241,
+   "lot_sqft": 7405,
+   "mls_number": "26024873",
+   "neighborhood": "James Island (other)",
+   "original_price": 795000,
+   "pct": 54,
+   "photo": null,
+   "price": 795000,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 795000
+    }
+   ],
+   "price_per_sqft": 290,
+   "rank": 6,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone X (shaded)",
+     "points": 4.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$290 per sq ft",
+     "points": 2.6
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,744 sq ft",
+     "points": 5.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.17 acre lot",
+     "points": 2.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1999",
+     "points": 2.0
+    }
+   },
+   "sqft": 2744,
+   "street": "1504 Clark Sound Cir",
+   "total": 21.6,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on size (2,744 sq ft); weakest on price and value ($290 per sq ft).",
+   "yard_verified": false,
+   "year_built": 1999,
+   "zip": "29412"
+  },
+  {
+   "address": "1619 Cuffy Ln, Charleston, SC 29412",
+   "baths": 4,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 9,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": null,
+    "checked": "2026-12-12",
+    "sfha": false,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "X (unshaded)"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.706161,
+   "listed_date": "2026-12-04",
+   "listing_office": "Abode Real Estate Group LLC",
+   "lon": -79.978683,
+   "lot_sqft": 14375,
+   "mls_number": "26031858",
+   "neighborhood": "James Island (other)",
+   "original_price": 749000,
+   "pct": 47,
+   "photo": null,
+   "price": 749000,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 749000
+    }
+   ],
+   "price_per_sqft": 362,
+   "rank": 7,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone X (unshaded)",
+     "points": 5.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$362 per sq ft",
+     "points": 0.6
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,069 sq ft",
+     "points": 2.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.33 acre lot",
+     "points": 4.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1969",
+     "points": 1.0
+    }
+   },
+   "sqft": 2069,
+   "street": "1619 Cuffy Ln",
+   "total": 18.6,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on flood risk (FEMA zone X (unshaded)); weakest on price and value ($362 per sq ft).",
+   "yard_verified": false,
+   "year_built": 1969,
+   "zip": "29412"
+  },
+  {
+   "address": "27 Westside Dr, Charleston, SC 29412",
+   "baths": 3,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 122,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": null,
+    "checked": "2026-12-12",
+    "sfha": false,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "X (shaded)"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.756599,
+   "listed_date": "2026-08-13",
+   "listing_office": "EXP Realty LLC",
+   "lon": -79.979917,
+   "lot_sqft": 13939,
+   "mls_number": "26022996",
+   "neighborhood": "James Island (other)",
+   "original_price": 750000,
+   "pct": 46,
+   "photo": null,
+   "price": 750000,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 750000
+    }
+   ],
+   "price_per_sqft": 354,
+   "rank": 8,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone X (shaded)",
+     "points": 4.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$354 per sq ft",
+     "points": 1.2
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,116 sq ft",
+     "points": 2.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.32 acre lot",
+     "points": 4.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1981",
+     "points": 1.0
+    }
+   },
+   "sqft": 2116,
+   "street": "27 Westside Dr",
+   "total": 18.2,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on flood risk (FEMA zone X (shaded)); weakest on price and value ($354 per sq ft).",
+   "yard_verified": false,
+   "year_built": 1981,
+   "zip": "29412"
+  },
+  {
+   "address": "1103 Starwood Ct, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 124,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": 11.0,
+    "checked": "2026-12-12",
+    "sfha": true,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "AE"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-12T15:33:56Z",
+   "lat": 32.724758,
+   "listed_date": "2026-08-11",
+   "listing_office": "Carolina One Real Estate",
+   "lon": -79.956819,
+   "lot_sqft": 6098,
+   "mls_number": "26022810",
+   "neighborhood": "James Island (other)",
+   "original_price": 648500,
+   "pct": 42,
+   "photo": null,
+   "price": 648500,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 648500
+    }
+   ],
+   "price_per_sqft": 340,
+   "rank": 9,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone AE",
+     "points": 2.5
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$340 per sq ft",
+     "points": 3.1
+    },
+    "sqft": {
+     "max": 5,
+     "note": "1,910 sq ft",
+     "points": 1.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.14 acre lot",
+     "points": 2.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1996",
+     "points": 2.0
+    }
+   },
+   "sqft": 1910,
+   "street": "1103 Starwood Ct",
+   "total": 16.6,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on location (James Island (other)); weakest on size (1,910 sq ft).",
+   "yard_verified": false,
+   "year_built": 1996,
+   "zip": "29412"
+  }
+ ],
+ "meta": {
+  "criteria": {
+   "beds_min": 4,
+   "price_max": 800000,
+   "price_min": 400000,
+   "sqft_min": 1800
+  },
+  "last_attempt": "2026-12-12T15:33:56Z",
+  "last_success": "2026-12-12T15:33:56Z",
+  "log": [],
+  "median_ppsf": 290,
+  "median_price": 750000,
+  "recently_off_market": [],
+  "source": "RentCast (CHS Regional MLS data)",
+  "source_ok": true,
+  "watching_above_budget": 3,
+  "weights": {
+   "flood": 5,
+   "neighborhood": 10,
+   "price": 10,
+   "sqft": 5,
+   "yard": 5,
+   "year": 5
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "days": {
+  "2026-12-12": {
+   "active": 9,
+   "flood_zones": [
+    "AE",
+    "AE",
+    "AE",
+    "AE",
+    "X (shaded)",
+    "X (shaded)",
+    "X (shaded)",
+    "X (unshaded)",
+    "X (unshaded)"
+   ],
+   "median_ppsf": 290,
+   "median_price": 750000
+  }
+ }
+}

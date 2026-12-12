@@ -38,6 +38,13 @@ Example override, keyed by the street address shown on the site:
 Saving a change to any file re-scores the list within a few minutes without using a
 RentCast request.
 
+## Phone alerts
+
+When a daily update finds a new qualifying home, a price cut, a home that newly fits the
+budget, a home back on the market or a listed home that has gone, it sends one push
+message through ntfy.sh. Install the free ntfy app and subscribe to the family's topic
+name, which is stored in the repository secret NTFY_TOPIC. Days with no change send nothing.
+
 ## Known limits
 
 - RentCast has no photos, descriptions or subdivision names. Named neighborhoods are

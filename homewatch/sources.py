@@ -35,6 +35,15 @@ def fetch_rentcast(crit, api_key):
     return data
 
 
+def send_ntfy(topic, title, body, click_url):
+    """Push one alert to the family's phones through ntfy.sh."""
+    req = urllib.request.Request(
+        "https://ntfy.sh/" + topic, data=body.encode("utf-8"), method="POST",
+        headers={"Title": title, "Click": click_url, "Tags": "house"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        resp.read()
+
+
 def fetch_flood(lat, lon):
     """FEMA flood hazard attributes at one point, or None when FEMA has no polygon there."""
     params = {

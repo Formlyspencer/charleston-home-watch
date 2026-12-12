@@ -1,0 +1,78 @@
+{
+  "source": "Realtor's Flexmls 'Newest Listings' digest emails",
+  "updated": "2026-12-12",
+  "listings": {
+    "26031947": {
+      "street": "544 Fort Johnson Road",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261205165610164176000000.jpg",
+      "digest_date": "2026-12-06",
+      "digest_price": 799999
+    },
+    "26030425": {
+      "street": "991 Clearspring Drive",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261109194318810079000000.jpg",
+      "digest_date": "2026-11-12",
+      "digest_price": 700000
+    },
+    "26029718": {
+      "street": "1514 Grimball Road",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261102151722013021000000.jpg",
+      "digest_date": "2026-11-03",
+      "digest_price": 780000
+    },
+    "26021712": {
+      "street": "1617 Secessionville Road",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20260728121336442232000000.jpg",
+      "digest_date": "2026-11-26",
+      "digest_price": 768900
+    },
+    "26027593": {
+      "street": "601 Flint Street",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261005190713523188000000.jpg",
+      "digest_date": "2026-12-04",
+      "digest_price": 735000
+    },
+    "26024873": {
+      "street": "1504 Clark Sound Circle",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20260903120127835833000000.jpg",
+      "digest_date": "2026-10-08",
+      "digest_price": 795000
+    },
+    "26031858": {
+      "street": "1619 Cuffy Lane",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261203234500040156000000.jpg",
+      "digest_date": "2026-12-04",
+      "digest_price": 749000
+    },
+    "26022996": {
+      "street": "27 Westside Drive",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20260812203422767126000000.jpg",
+      "digest_date": "2026-11-17",
+      "digest_price": 750000
+    },
+    "26022810": {
+      "street": "1103 Starwood Court",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261008162824798844000000.jpg",
+      "digest_date": "2026-10-10",
+      "digest_price": 648500
+    },
+    "26013676": {
+      "street": "1486 Springwater Court",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20260511172709163089000000.jpg",
+      "digest_date": "2026-09-03",
+      "digest_price": 875000
+    },
+    "26024119": {
+      "street": "241 Woodland Shores Road",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20260825183934981329000000.jpg",
+      "digest_date": "2026-12-05",
+      "digest_price": 869000
+    },
+    "26000392": {
+      "street": "307 Papa Charlie Way",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261124145242513202000000.jpg",
+      "digest_date": "2026-11-25",
+      "digest_price": 824000
+    }
+  }
+}

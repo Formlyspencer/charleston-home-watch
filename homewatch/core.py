@@ -167,13 +167,48 @@ def update_state(state, listings, run_time, crit, overrides=None):
             continue
         rec["missed_runs"] = rec.get("missed_runs", 0) + 1
         if rec["missed_runs"] >= crit["missed_runs_before_removal"]:
+            rec["events"].append({"date": day, "type": "off_market",
+                                  "was_on_list": bool(rec.get("eligible"))})
             rec["tracking"] = "off_market"
             rec["status"] = "Off market"
             rec["eligible"] = False
-            rec["events"].append({"date": day, "type": "off_market"})
         else:
             rec["tracking"] = "stale"
     return state
+
+
+def build_alerts(props, day):
+    """One line per home with a change recorded on the given day that is worth a phone alert.
+
+    Each event is marked once used, so re-running on the same day sends nothing twice.
+    """
+    order = ["now_qualifies", "back_on_market", "new", "price_drop", "off_market"]
+    lines = []
+    for rec in props.values():
+        fresh = [e for e in rec.get("events", []) if e.get("date") == day and not e.get("alerted")]
+        for e in fresh:
+            e["alerted"] = True
+        kinds = {e["type"]: e for e in fresh}
+        kind = next((k for k in order if k in kinds), None)
+        if kind is None:
+            continue
+        street = str(rec.get("street"))
+        price = "$" + format(rec["price"], ",") if rec.get("price") else "price unknown"
+        if kind == "off_market":
+            if kinds[kind].get("was_on_list"):
+                lines.append("Off the market: " + street)
+        elif not rec.get("eligible"):
+            continue
+        elif kind == "now_qualifies":
+            lines.append("Now in budget: " + street + ", " + price)
+        elif kind == "back_on_market":
+            lines.append("Back on the market: " + street + ", " + price)
+        elif kind == "new":
+            lines.append("New listing: " + street + ", " + price)
+        else:
+            lines.append("Price cut: " + street + ", $" + format(kinds[kind]["from"], ",")
+                         + " to $" + format(kinds[kind]["to"], ","))
+    return sorted(lines)
 
 
 def classify_flood(attrs):

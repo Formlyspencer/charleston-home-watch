@@ -122,6 +122,33 @@ class Tracking(unittest.TestCase):
         self.assertEqual(list(state["properties"].values())[0]["year_built"], 2005)
 
 
+class Alerts(unittest.TestCase):
+    def pull(self, state, listings, day):
+        return core.update_state(state, listings, day + "T10:00:00Z", CRIT)
+
+    def test_new_drop_and_gone(self):
+        state = self.pull({}, [home(), home(street="2 Test Rd", price=780000)], "2026-01-01")
+        self.assertEqual(len(core.build_alerts(state["properties"], "2026-01-01")), 2)
+        self.pull(state, [home(price=690000), home(street="3 Test Rd")], "2026-01-02")
+        self.pull(state, [home(price=690000), home(street="3 Test Rd")], "2026-01-03")
+        self.assertEqual(core.build_alerts(state["properties"], "2026-01-03"),
+                         ["Off the market: 2 Test Rd"])
+        self.assertEqual(core.build_alerts(state["properties"], "2026-01-02"),
+                         ["New listing: 3 Test Rd, $700,000", "Price cut: 1 Test Rd, $700,000 to $690,000"])
+
+    def test_nothing_is_sent_twice(self):
+        state = self.pull({}, [home()], "2026-01-01")
+        self.assertEqual(len(core.build_alerts(state["properties"], "2026-01-01")), 1)
+        self.assertEqual(core.build_alerts(state["properties"], "2026-01-01"), [])
+
+    def test_ineligible_homes_are_quiet_until_they_qualify(self):
+        state = self.pull({}, [home(price=850000)], "2026-01-01")
+        self.assertEqual(core.build_alerts(state["properties"], "2026-01-01"), [])
+        self.pull(state, [home(price=795000)], "2026-01-02")
+        self.assertEqual(core.build_alerts(state["properties"], "2026-01-02"),
+                         ["Now in budget: 1 Test Rd, $795,000"])
+
+
 class Scoring(unittest.TestCase):
     def test_spec_tables(self):
         cases = [("sqft", "sqft", [(1800, 1), (1999, 1), (2000, 2), (2199, 2), (2200, 4), (2400, 5)]),

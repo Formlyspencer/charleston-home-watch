@@ -19,6 +19,7 @@ HISTORY = os.path.join(ROOT, "data", "history.json")
 DIGEST = os.path.join(ROOT, "data", "digest.json")
 BOARD = os.path.join(ROOT, "site", "data", "leaderboard.json")
 FLOOD_RECHECK_DAYS = 30
+SITE_URL = "https://formlyspencer.github.io/charleston-home-watch/"
 PUBLIC_FIELDS = [
     "street", "address", "city", "zip", "lat", "lon", "beds", "baths", "sqft", "lot_sqft",
     "year_built", "price", "original_price", "listed_date", "days_on_market", "mls_number",
@@ -87,6 +88,7 @@ def main(argv):
     log = []
     source_ok = True
     offline = "--offline" in argv
+    first_run = not state["properties"]
 
     if not offline:
         try:
@@ -118,6 +120,15 @@ def main(argv):
         eligible = [r for r in props.values() if r.get("eligible")]
         ranked = core.rank_homes(eligible, cfg, crit, overrides)
         board["homes"] = [{k: h.get(k) for k in PUBLIC_FIELDS} for h in ranked]
+        if not offline:
+            alerts = core.build_alerts(props, run_time[:10])
+            topic = os.environ.get("NTFY_TOPIC")
+            if alerts and topic and not first_run:
+                title = "Home Watch: " + str(len(alerts)) + (" update" if len(alerts) == 1 else " updates")
+                try:
+                    sources.send_ntfy(topic, title, "\n".join(alerts), SITE_URL)
+                except Exception as exc:
+                    log.append("Phone alert failed: " + str(exc)[:120])
         save(STATE, state)
 
     meta = board["meta"]

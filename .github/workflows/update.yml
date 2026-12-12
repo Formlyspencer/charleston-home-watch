@@ -1,0 +1,68 @@
+name: Update listings
+
+on:
+  schedule:
+    - cron: "23 11 * * *"   # daily, about 6:23 am Eastern
+  workflow_dispatch:
+    inputs:
+      offline:
+        description: "Re-score only (no RentCast request)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["config/**", "site/**", "homewatch/**", "run.py", "data/digest.json"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-listings
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run tests
+        run: python3 -m unittest discover -s tests
+
+      - name: Refresh leaderboard
+        env:
+          RENTCAST_API_KEY: ${{ secrets.RENTCAST_API_KEY }}
+          OFFLINE: ${{ (github.event_name == 'push' || inputs.offline) && '--offline' || '' }}
+        run: python3 run.py $OFFLINE
+
+      - name: Save data
+        run: |
+          git config user.name "home-watch-bot"
+          git config user.email "home-watch-bot@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "Update listings"
+          git push
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Add map library
+        run: |
+          mkdir -p site/vendor && cd site/vendor
+          npm pack leaflet@1.9.4 --silent
+          tar -xzf leaflet-1.9.4.tgz
+          cp package/dist/leaflet.js package/dist/leaflet.css .
+          rm -rf package leaflet-1.9.4.tgz
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4

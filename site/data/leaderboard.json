@@ -5,7 +5,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 9,
+   "days_on_market": 10,
    "events": [
     {
      "date": "2026-12-12",
@@ -22,7 +22,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
+   "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.744028,
    "listed_date": "2026-12-04",
    "listing_office": "Charleston Real Estate Group",
@@ -90,7 +90,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 32,
+   "days_on_market": 33,
    "events": [
     {
      "date": "2026-12-12",
@@ -107,7 +107,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
+   "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.69453,
    "listed_date": "2026-11-11",
    "listing_office": "EXP Realty LLC",
@@ -175,7 +175,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 41,
+   "days_on_market": 42,
    "events": [
     {
      "date": "2026-12-12",
@@ -192,7 +192,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
+   "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.702989,
    "listed_date": "2026-11-02",
    "listing_office": "Realty One Group Coastal",
@@ -260,7 +260,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 136,
+   "days_on_market": 137,
    "events": [
     {
      "date": "2026-12-12",
@@ -277,7 +277,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
+   "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.704027,
    "listed_date": "2026-07-30",
    "listing_office": "The Boulevard Company, LLC",
@@ -418,7 +418,7 @@
    "street": "601 Flint St",
    "total": 22.4,
    "total_max": 40,
-   "tracking": "active",
+   "tracking": "stale",
    "user_note": null,
    "why": "Strongest on size (2,640 sq ft); weakest on age (Built 1986).",
    "yard_verified": false,
@@ -430,7 +430,7 @@
    "baths": 3.5,
    "beds": 5,
    "city": "Charleston",
-   "days_on_market": 101,
+   "days_on_market": 102,
    "events": [
     {
      "date": "2026-12-12",
@@ -447,7 +447,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
+   "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.72927,
    "listed_date": "2026-09-03",
    "listing_office": "Tabby Realty LLC",
@@ -515,7 +515,7 @@
    "baths": 4,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 9,
+   "days_on_market": 10,
    "events": [
     {
      "date": "2026-12-12",
@@ -532,7 +532,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
+   "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.706161,
    "listed_date": "2026-12-04",
    "listing_office": "Abode Real Estate Group LLC",
@@ -600,7 +600,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 122,
+   "days_on_market": 123,
    "events": [
     {
      "date": "2026-12-12",
@@ -617,7 +617,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
+   "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.756599,
    "listed_date": "2026-08-13",
    "listing_office": "EXP Realty LLC",
@@ -685,7 +685,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 124,
+   "days_on_market": 125,
    "events": [
     {
      "date": "2026-12-12",
@@ -702,7 +702,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
+   "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.724758,
    "listed_date": "2026-08-11",
    "listing_office": "Carolina One Real Estate",
@@ -773,8 +773,8 @@
    "price_min": 400000,
    "sqft_min": 1800
   },
-  "last_attempt": "2026-12-12T16:01:01Z",
-  "last_success": "2026-12-12T15:33:56Z",
+  "last_attempt": "2026-12-14T00:24:25Z",
+  "last_success": "2026-12-14T00:24:25Z",
   "log": [],
   "median_ppsf": 290,
   "median_price": 750000,

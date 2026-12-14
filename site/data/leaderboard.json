@@ -704,7 +704,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 515000,
    "pct": 48,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20260912170533692182000000.jpg",
    "price": 515000,
    "price_history": [
     {
@@ -788,7 +788,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 549000,
    "pct": 48,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261130192920756466000000.jpg",
    "price": 549000,
    "price_history": [
     {
@@ -957,7 +957,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 749000,
    "pct": 42,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20260729124025883295000000.jpg",
    "price": 749000,
    "price_history": [
     {
@@ -1041,7 +1041,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 650000,
    "pct": 39,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20260917014553756873000000.jpg",
    "price": 650000,
    "price_history": [
     {
@@ -1125,7 +1125,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 675000,
    "pct": 36,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261130134255326910000000.jpg",
    "price": 675000,
    "price_history": [
     {
@@ -1270,16 +1270,16 @@
    "price_min": 400000,
    "sqft_min": 1700
   },
-  "last_attempt": "2026-12-14T02:33:47Z",
+  "last_attempt": "2026-12-14T12:11:08Z",
   "last_success": "2026-12-14T02:33:47Z",
   "log": [
-   "FEMA lookup failed for 1263 Honeysuckle Ln: <urlopen error [Errno 104] Connection reset by peer>",
-   "FEMA lookup failed for 728 Gilmore Ct: <urlopen error [Errno 104] Connection reset by peer>",
-   "FEMA lookup failed for 1618 Patterson Ave: <urlopen error [Errno 104] Connection reset by peer>",
    "FEMA lookup failed for 1098 Williams Rd: <urlopen error [Errno 104] Connection reset by peer>",
-   "FEMA lookup failed for 55 Held Cir: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 1263 Honeysuckle Ln: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 1618 Patterson Ave: <urlopen error [Errno 104] Connection reset by peer>",
    "FEMA lookup failed for 295 Rebel Kat Ct: <urlopen error [Errno 104] Connection reset by peer>",
-   "FEMA lookup failed for 528 Kell Pl: <urlopen error [Errno 104] Connection reset by peer>"
+   "FEMA lookup failed for 528 Kell Pl: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 55 Held Cir: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 728 Gilmore Ct: <urlopen error [Errno 104] Connection reset by peer>"
   ],
   "median_ppsf": 340,
   "median_price": 749000,

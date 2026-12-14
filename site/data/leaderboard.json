@@ -22,7 +22,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.744028,
    "listed_date": "2026-12-04",
    "listing_office": "Charleston Real Estate Group",
@@ -107,7 +107,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.69453,
    "listed_date": "2026-11-11",
    "listing_office": "EXP Realty LLC",
@@ -116,7 +116,7 @@
    "mls_number": "26030425",
    "neighborhood": "James Island (other)",
    "original_price": 700000,
-   "pct": 69,
+   "pct": 70,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20261109194318810079000000.jpg",
    "price": 700000,
    "price_history": [
@@ -141,7 +141,7 @@
     "price": {
      "max": 10,
      "note": "$271 per sq ft",
-     "points": 5.7
+     "points": 5.9
     },
     "sqft": {
      "max": 5,
@@ -161,7 +161,7 @@
    },
    "sqft": 2584,
    "street": "991 Clearspring Dr",
-   "total": 27.7,
+   "total": 27.9,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -192,7 +192,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.702989,
    "listed_date": "2026-11-02",
    "listing_office": "Realty One Group Coastal",
@@ -201,7 +201,7 @@
    "mls_number": "26029718",
    "neighborhood": "James Island (other)",
    "original_price": 780000,
-   "pct": 66,
+   "pct": 68,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20261102151722013021000000.jpg",
    "price": 780000,
    "price_history": [
@@ -226,7 +226,7 @@
     "price": {
      "max": 10,
      "note": "$274 per sq ft",
-     "points": 4.1
+     "points": 4.5
     },
     "sqft": {
      "max": 5,
@@ -246,7 +246,7 @@
    },
    "sqft": 2846,
    "street": "1514 Grimball Rd Ext",
-   "total": 26.6,
+   "total": 27.0,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -277,7 +277,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.704027,
    "listed_date": "2026-07-30",
    "listing_office": "The Boulevard Company, LLC",
@@ -286,7 +286,7 @@
    "mls_number": "26021712",
    "neighborhood": "James Island (other)",
    "original_price": 768900,
-   "pct": 62,
+   "pct": 65,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20260728121336442232000000.jpg",
    "price": 768900,
    "price_history": [
@@ -311,7 +311,7 @@
     "price": {
      "max": 10,
      "note": "$314 per sq ft",
-     "points": 2.1
+     "points": 3.6
     },
     "sqft": {
      "max": 5,
@@ -331,98 +331,13 @@
    },
    "sqft": 2450,
    "street": "1617 Secessionville Rd",
-   "total": 24.6,
+   "total": 26.1,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
    "why": "Strongest on size (2,450 sq ft); weakest on price and value ($314 per sq ft).",
    "yard_verified": false,
    "year_built": 2017,
-   "zip": "29412"
-  },
-  {
-   "address": "601 Flint St, Charleston, SC 29412",
-   "baths": 3,
-   "beds": 4,
-   "city": "Charleston",
-   "days_on_market": 67,
-   "events": [
-    {
-     "date": "2026-12-12",
-     "type": "new"
-    }
-   ],
-   "fenced": null,
-   "first_seen": "2026-12-12T15:33:56Z",
-   "flood": {
-    "bfe": 10.0,
-    "checked": "2026-12-12",
-    "sfha": true,
-    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
-    "zone": "AE"
-   },
-   "hoa_fee": null,
-   "last_verified": "2026-12-12T15:33:56Z",
-   "lat": 32.751081,
-   "listed_date": "2026-10-05",
-   "listing_office": "Opendoor Brokerage, LLC",
-   "lon": -79.97691,
-   "lot_sqft": 12632,
-   "mls_number": "26027593",
-   "neighborhood": "James Island (other)",
-   "original_price": 735000,
-   "pct": 56,
-   "photo": "https://cdn.photos.sparkplatform.com/chs/20261005190713523188000000.jpg",
-   "price": 735000,
-   "price_history": [
-    {
-     "date": "2026-12-12",
-     "price": 735000
-    }
-   ],
-   "price_per_sqft": 278,
-   "rank": 5,
-   "scores": {
-    "flood": {
-     "max": 5,
-     "note": "FEMA zone AE",
-     "points": 2.5
-    },
-    "neighborhood": {
-     "max": 10,
-     "note": "James Island (other)",
-     "points": 6.0
-    },
-    "price": {
-     "max": 10,
-     "note": "$278 per sq ft",
-     "points": 4.1
-    },
-    "sqft": {
-     "max": 5,
-     "note": "2,640 sq ft",
-     "points": 5.0
-    },
-    "yard": {
-     "max": 5,
-     "note": "0.29 acre lot",
-     "points": 4.0
-    },
-    "year": {
-     "max": 5,
-     "note": "Built 1986",
-     "points": 1.0
-    }
-   },
-   "sqft": 2640,
-   "street": "601 Flint St",
-   "total": 22.6,
-   "total_max": 40,
-   "tracking": "stale",
-   "user_note": null,
-   "why": "Strongest on size (2,640 sq ft); weakest on age (Built 1986).",
-   "yard_verified": false,
-   "year_built": 1986,
    "zip": "29412"
   },
   {
@@ -447,7 +362,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.72927,
    "listed_date": "2026-09-03",
    "listing_office": "Tabby Realty LLC",
@@ -456,7 +371,7 @@
    "mls_number": "26024873",
    "neighborhood": "James Island (other)",
    "original_price": 795000,
-   "pct": 54,
+   "pct": 58,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20260903120127835833000000.jpg",
    "price": 795000,
    "price_history": [
@@ -466,7 +381,7 @@
     }
    ],
    "price_per_sqft": 290,
-   "rank": 6,
+   "rank": 5,
    "scores": {
     "flood": {
      "max": 5,
@@ -481,7 +396,7 @@
     "price": {
      "max": 10,
      "note": "$290 per sq ft",
-     "points": 2.8
+     "points": 4.0
     },
     "sqft": {
      "max": 5,
@@ -501,7 +416,7 @@
    },
    "sqft": 2744,
    "street": "1504 Clark Sound Cir",
-   "total": 21.8,
+   "total": 23.0,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -532,7 +447,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.706161,
    "listed_date": "2026-12-04",
    "listing_office": "Abode Real Estate Group LLC",
@@ -541,7 +456,7 @@
    "mls_number": "26031858",
    "neighborhood": "James Island (other)",
    "original_price": 749000,
-   "pct": 47,
+   "pct": 49,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20261203234500040156000000.jpg",
    "price": 749000,
    "price_history": [
@@ -551,7 +466,7 @@
     }
    ],
    "price_per_sqft": 362,
-   "rank": 7,
+   "rank": 6,
    "scores": {
     "flood": {
      "max": 5,
@@ -566,7 +481,7 @@
     "price": {
      "max": 10,
      "note": "$362 per sq ft",
-     "points": 0.6
+     "points": 1.7
     },
     "sqft": {
      "max": 5,
@@ -586,13 +501,97 @@
    },
    "sqft": 2069,
    "street": "1619 Cuffy Ln",
-   "total": 18.6,
+   "total": 19.7,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
    "why": "Strongest on flood risk (FEMA zone X (unshaded)); weakest on price and value ($362 per sq ft).",
    "yard_verified": false,
    "year_built": 1969,
+   "zip": "29412"
+  },
+  {
+   "address": "295 Rebel Kat Ct, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 14,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.7298853,
+   "listed_date": "2026-11-30",
+   "listing_office": null,
+   "lon": -79.94952529999999,
+   "lot_sqft": 16988,
+   "mls_number": null,
+   "neighborhood": "James Island (other)",
+   "original_price": 799990,
+   "pct": 48,
+   "photo": null,
+   "price": 799990,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 799990
+    }
+   ],
+   "price_per_sqft": 382,
+   "rank": 7,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "Flood zone not yet verified",
+     "points": 1.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$382 per sq ft",
+     "points": 0.4
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,096 sq ft",
+     "points": 2.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.39 acre lot",
+     "points": 5.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 2026",
+     "points": 5.0
+    }
+   },
+   "sqft": 2096,
+   "street": "295 Rebel Kat Ct",
+   "total": 19.4,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on age (Built 2026); weakest on price and value ($382 per sq ft).",
+   "yard_verified": false,
+   "year_built": 2026,
    "zip": "29412"
   },
   {
@@ -617,7 +616,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.756599,
    "listed_date": "2026-08-13",
    "listing_office": "EXP Realty LLC",
@@ -626,7 +625,7 @@
    "mls_number": "26022996",
    "neighborhood": "James Island (other)",
    "original_price": 750000,
-   "pct": 46,
+   "pct": 48,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20260812203422767126000000.jpg",
    "price": 750000,
    "price_history": [
@@ -651,7 +650,7 @@
     "price": {
      "max": 10,
      "note": "$354 per sq ft",
-     "points": 1.2
+     "points": 2.1
     },
     "sqft": {
      "max": 5,
@@ -671,11 +670,11 @@
    },
    "sqft": 2116,
    "street": "27 Westside Dr",
-   "total": 18.2,
+   "total": 19.1,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
-   "why": "Strongest on flood risk (FEMA zone X (shaded)); weakest on price and value ($354 per sq ft).",
+   "why": "Strongest on flood risk (FEMA zone X (shaded)); weakest on age (Built 1981).",
    "yard_verified": false,
    "year_built": 1981,
    "zip": "29412"
@@ -695,7 +694,7 @@
     "zone": "Unverified"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.727039,
    "listed_date": "2026-09-16",
    "listing_office": "EXP Realty LLC",
@@ -704,7 +703,7 @@
    "mls_number": "26025916",
    "neighborhood": "James Island (other)",
    "original_price": 515000,
-   "pct": 44,
+   "pct": 48,
    "photo": null,
    "price": 515000,
    "price_history": [
@@ -729,7 +728,7 @@
     "price": {
      "max": 10,
      "note": "$301 per sq ft",
-     "points": 5.8
+     "points": 7.1
     },
     "sqft": {
      "max": 5,
@@ -749,13 +748,97 @@
    },
    "sqft": 1710,
    "street": "1263 Honeysuckle Ln",
-   "total": 17.8,
+   "total": 19.1,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
-   "why": "Strongest on yard (0.24 acre lot); weakest on size (1,710 sq ft).",
+   "why": "Strongest on price and value ($301 per sq ft); weakest on size (1,710 sq ft).",
    "yard_verified": false,
    "year_built": 1969,
+   "zip": "29412"
+  },
+  {
+   "address": "528 Kell Pl, Charleston, SC 29412",
+   "baths": 3,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 14,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.749128,
+   "listed_date": "2026-11-30",
+   "listing_office": "Three Real Estate LLC",
+   "lon": -79.999467,
+   "lot_sqft": 13068,
+   "mls_number": "26031574",
+   "neighborhood": "James Island (other)",
+   "original_price": 549000,
+   "pct": 48,
+   "photo": null,
+   "price": 549000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 549000
+    }
+   ],
+   "price_per_sqft": 315,
+   "rank": 10,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "Flood zone not yet verified",
+     "points": 1.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$315 per sq ft",
+     "points": 6.0
+    },
+    "sqft": {
+     "max": 5,
+     "note": "1,742 sq ft",
+     "points": 1.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.30 acre lot",
+     "points": 4.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1962",
+     "points": 1.0
+    }
+   },
+   "sqft": 1742,
+   "street": "528 Kell Pl",
+   "total": 19.0,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on yard (0.30 acre lot); weakest on size (1,742 sq ft).",
+   "yard_verified": false,
+   "year_built": 1962,
    "zip": "29412"
   },
   {
@@ -780,7 +863,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.724758,
    "listed_date": "2026-08-11",
    "listing_office": "Carolina One Real Estate",
@@ -789,7 +872,7 @@
    "mls_number": "26022810",
    "neighborhood": "James Island (other)",
    "original_price": 648500,
-   "pct": 41,
+   "pct": 45,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20261008162824798844000000.jpg",
    "price": 648500,
    "price_history": [
@@ -799,7 +882,7 @@
     }
    ],
    "price_per_sqft": 340,
-   "rank": 10,
+   "rank": 11,
    "scores": {
     "flood": {
      "max": 5,
@@ -814,7 +897,7 @@
     "price": {
      "max": 10,
      "note": "$340 per sq ft",
-     "points": 3.0
+     "points": 4.4
     },
     "sqft": {
      "max": 5,
@@ -834,13 +917,349 @@
    },
    "sqft": 1910,
    "street": "1103 Starwood Ct",
-   "total": 16.5,
+   "total": 17.9,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
    "why": "Strongest on location (James Island (other)); weakest on size (1,910 sq ft).",
    "yard_verified": false,
    "year_built": 1996,
+   "zip": "29412"
+  },
+  {
+   "address": "728 Gilmore Ct, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 137,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.736174,
+   "listed_date": "2026-07-30",
+   "listing_office": "Carolina One Real Estate",
+   "lon": -79.921392,
+   "lot_sqft": 11326,
+   "mls_number": "26021770",
+   "neighborhood": "James Island (other)",
+   "original_price": 749000,
+   "pct": 42,
+   "photo": null,
+   "price": 749000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 749000
+    }
+   ],
+   "price_per_sqft": 344,
+   "rank": 12,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "Flood zone not yet verified",
+     "points": 1.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$344 per sq ft",
+     "points": 2.8
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,179 sq ft",
+     "points": 2.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.26 acre lot",
+     "points": 4.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1989",
+     "points": 1.0
+    }
+   },
+   "sqft": 2179,
+   "street": "728 Gilmore Ct",
+   "total": 16.8,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on yard (0.26 acre lot); weakest on age (Built 1989).",
+   "yard_verified": false,
+   "year_built": 1989,
+   "zip": "29412"
+  },
+  {
+   "address": "1618 Patterson Ave, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 88,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.742334,
+   "listed_date": "2026-09-17",
+   "listing_office": "Modern + Main Realty",
+   "lon": -79.967153,
+   "lot_sqft": 10019,
+   "mls_number": "26026013",
+   "neighborhood": "James Island (other)",
+   "original_price": 650000,
+   "pct": 39,
+   "photo": null,
+   "price": 650000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 650000
+    }
+   ],
+   "price_per_sqft": 352,
+   "rank": 13,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "Flood zone not yet verified",
+     "points": 1.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$352 per sq ft",
+     "points": 3.7
+    },
+    "sqft": {
+     "max": 5,
+     "note": "1,848 sq ft",
+     "points": 1.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.23 acre lot",
+     "points": 3.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1955",
+     "points": 1.0
+    }
+   },
+   "sqft": 1848,
+   "street": "1618 Patterson Ave",
+   "total": 15.7,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on yard (0.23 acre lot); weakest on size (1,848 sq ft).",
+   "yard_verified": false,
+   "year_built": 1955,
+   "zip": "29412"
+  },
+  {
+   "address": "55 Held Cir, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 14,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.735217,
+   "listed_date": "2026-11-30",
+   "listing_office": "The Pulse Charleston",
+   "lon": -79.958563,
+   "lot_sqft": 10890,
+   "mls_number": "26031535",
+   "neighborhood": "James Island (other)",
+   "original_price": 675000,
+   "pct": 36,
+   "photo": null,
+   "price": 675000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 675000
+    }
+   ],
+   "price_per_sqft": 383,
+   "rank": 14,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "Flood zone not yet verified",
+     "points": 1.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$383 per sq ft",
+     "points": 1.6
+    },
+    "sqft": {
+     "max": 5,
+     "note": "1,762 sq ft",
+     "points": 1.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.25 acre lot",
+     "points": 4.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1984",
+     "points": 1.0
+    }
+   },
+   "sqft": 1762,
+   "street": "55 Held Cir",
+   "total": 14.6,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on yard (0.25 acre lot); weakest on price and value ($383 per sq ft).",
+   "yard_verified": false,
+   "year_built": 1984,
+   "zip": "29412"
+  },
+  {
+   "address": "1098 Williams Rd, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 16,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.731081,
+   "listed_date": "2026-11-28",
+   "listing_office": null,
+   "lon": -79.940356,
+   "lot_sqft": null,
+   "mls_number": null,
+   "neighborhood": "James Island (other)",
+   "original_price": 749000,
+   "pct": 31,
+   "photo": null,
+   "price": 749000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 749000
+    }
+   ],
+   "price_per_sqft": 374,
+   "rank": 15,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "Flood zone not yet verified",
+     "points": 1.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$374 per sq ft",
+     "points": 1.4
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,000 sq ft",
+     "points": 2.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "Lot size unknown",
+     "points": 1.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Year built unknown",
+     "points": 1.0
+    }
+   },
+   "sqft": 2000,
+   "street": "1098 Williams Rd",
+   "total": 12.4,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on location (James Island (other)); weakest on price and value ($374 per sq ft).",
+   "yard_verified": false,
+   "year_built": null,
    "zip": "29412"
   }
  ],
@@ -851,17 +1270,29 @@
    "price_min": 400000,
    "sqft_min": 1700
   },
-  "last_attempt": "2026-12-14T00:55:24Z",
-  "last_success": "2026-12-14T00:24:25Z",
+  "last_attempt": "2026-12-14T02:33:47Z",
+  "last_success": "2026-12-14T02:33:47Z",
   "log": [
-   "FEMA lookup failed for 1263 Honeysuckle Ln: The read operation timed out"
+   "FEMA lookup failed for 1263 Honeysuckle Ln: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 728 Gilmore Ct: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 1618 Patterson Ave: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 1098 Williams Rd: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 55 Held Cir: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 295 Rebel Kat Ct: <urlopen error [Errno 104] Connection reset by peer>",
+   "FEMA lookup failed for 528 Kell Pl: <urlopen error [Errno 104] Connection reset by peer>"
   ],
-  "median_ppsf": 295.5,
-  "median_price": 749500.0,
-  "recently_off_market": [],
+  "median_ppsf": 340,
+  "median_price": 749000,
+  "recently_off_market": [
+   {
+    "date": "2026-12-14",
+    "price": 735000,
+    "street": "601 Flint St"
+   }
+  ],
   "source": "RentCast (CHS Regional MLS data)",
   "source_ok": true,
-  "watching_above_budget": 3,
+  "watching_above_budget": 7,
   "weights": {
    "flood": 5,
    "neighborhood": 10,

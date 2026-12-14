@@ -13,7 +13,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.730049,
    "listed_date": "2026-10-07",
    "listing_office": "Lighthouse Real Estate, Llc",
@@ -57,7 +57,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.729633,
    "listed_date": "2026-11-18",
    "listing_office": "EXP Realty LLC",
@@ -88,6 +88,321 @@
    "year_built": 1961,
    "zip": "29412"
   },
+  "1038 farmington rd|29412": {
+   "address": "1038 Farmington Rd, Charleston, SC 29412",
+   "baths": 3,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 74,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.728344,
+   "listed_date": "2026-10-01",
+   "listing_office": "iSaveRealty",
+   "listing_type": "Standard",
+   "lon": -79.952083,
+   "lot_sqft": 14810,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26027254",
+   "mls_numbers": [
+    "26027254"
+   ],
+   "original_price": 699000,
+   "price": 699000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 699000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:27:09.119Z",
+   "sqft": 1600,
+   "status": "Active",
+   "street": "1038 Farmington Rd",
+   "tracking": "active",
+   "year_built": 1967,
+   "zip": "29412"
+  },
+  "1048 hills plantation dr|29412": {
+   "address": "1048 Hills Plantation Dr, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 14,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside price range"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.707473,
+   "listed_date": "2026-11-30",
+   "listing_office": "Better Homes And Gardens Real Estate Palmetto",
+   "listing_type": "Standard",
+   "lon": -79.948696,
+   "lot_sqft": 3920,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26031539",
+   "mls_numbers": [
+    "26031539"
+   ],
+   "original_price": 849000,
+   "price": 849000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 849000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T06:42:02.047Z",
+   "sqft": 2278,
+   "status": "Active",
+   "street": "1048 Hills Plantation Dr",
+   "tracking": "active",
+   "year_built": 2015,
+   "zip": "29412"
+  },
+  "1060 pauline ave|29412": {
+   "address": "1060 Pauline Ave, James Island, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "James Island",
+   "days_on_market": 153,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.726672,
+   "listed_date": "2026-07-14",
+   "listing_office": "Coldwell Banker Realty",
+   "listing_type": "Short Sale",
+   "lon": -79.963465,
+   "lot_sqft": 20038,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26020145",
+   "mls_numbers": [
+    "26020145"
+   ],
+   "original_price": 552000,
+   "price": 552000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 552000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:14:20.937Z",
+   "sqft": 1350,
+   "status": "Active",
+   "street": "1060 Pauline Ave",
+   "tracking": "active",
+   "year_built": 1961,
+   "zip": "29412"
+  },
+  "1062 secessionville rd|29412": {
+   "address": "1062 Secessionville Rd, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 20,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.727884,
+   "listed_date": "2026-11-24",
+   "listing_office": "Carolina One Real Estate",
+   "listing_type": "Standard",
+   "lon": -79.955922,
+   "lot_sqft": 6970,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26031377",
+   "mls_numbers": [
+    "26031377"
+   ],
+   "original_price": 450000,
+   "price": 450000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 450000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T06:42:02.091Z",
+   "sqft": 1021,
+   "status": "Active",
+   "street": "1062 Secessionville Rd",
+   "tracking": "active",
+   "year_built": 1988,
+   "zip": "29412"
+  },
+  "1082 old battery cir|29412": {
+   "address": "1082 Old Battery Cir, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 38,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.707305,
+   "listed_date": "2026-11-06",
+   "listing_office": "Agentowned Preferred Group",
+   "listing_type": "Standard",
+   "lon": -79.953922,
+   "lot_sqft": 7405,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26030073",
+   "mls_numbers": [
+    "26030073"
+   ],
+   "original_price": 549900,
+   "price": 549900,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 549900
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T08:34:30.626Z",
+   "sqft": 1285,
+   "status": "Active",
+   "street": "1082 Old Battery Cir",
+   "tracking": "active",
+   "year_built": 1994,
+   "zip": "29412"
+  },
+  "1083 oakcrest dr|29412": {
+   "address": "1083 Oakcrest Dr, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 78,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.724539,
+   "listed_date": "2026-09-27",
+   "listing_office": "Factotum Real Estate, Llc",
+   "listing_type": "Standard",
+   "lon": -79.963269,
+   "lot_sqft": 11326,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26026848",
+   "mls_numbers": [
+    "26026848"
+   ],
+   "original_price": 549000,
+   "price": 549000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 549000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:39:01.627Z",
+   "sqft": 1321,
+   "status": "Active",
+   "street": "1083 Oakcrest Dr",
+   "tracking": "active",
+   "year_built": 1985,
+   "zip": "29412"
+  },
+  "1098 williams rd|29412": {
+   "address": "1098 Williams Rd, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 16,
+   "eligible": true,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "ineligible_reasons": [],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.731081,
+   "listed_date": "2026-11-28",
+   "listing_office": null,
+   "listing_type": "New Construction",
+   "lon": -79.940356,
+   "lot_sqft": null,
+   "missed_runs": 0,
+   "mls_name": null,
+   "mls_number": null,
+   "mls_numbers": [],
+   "original_price": 749000,
+   "price": 749000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 749000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T06:42:02.135Z",
+   "sqft": 2000,
+   "status": "Active",
+   "street": "1098 Williams Rd",
+   "tracking": "active",
+   "year_built": null,
+   "zip": "29412"
+  },
   "1103 starwood ct|29412": {
    "address": "1103 Starwood Ct, Charleston, SC 29412",
    "baths": 2.5,
@@ -111,7 +426,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.724758,
    "listed_date": "2026-08-11",
    "listing_office": "Carolina One Real Estate",
@@ -143,6 +458,50 @@
    "year_built": 1996,
    "zip": "29412"
   },
+  "1120 fort johnson rd|29412": {
+   "address": "1120 Fort Johnson Rd, Unit A, Charleston, SC 29412",
+   "baths": 1,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 269,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.728356,
+   "listed_date": "2026-03-20",
+   "listing_office": "Carolina One Real Estate",
+   "listing_type": "Standard",
+   "lon": -79.940896,
+   "lot_sqft": 69696,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26007950",
+   "mls_numbers": [
+    "26007950"
+   ],
+   "original_price": 410000,
+   "price": 410000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 410000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:27:15.468Z",
+   "sqft": 1100,
+   "status": "Active",
+   "street": "1120 Fort Johnson Rd",
+   "tracking": "active",
+   "year_built": 1966,
+   "zip": "29412"
+  },
   "1129 quail dr|29412": {
    "address": "1129 Quail Dr, Charleston, SC 29412",
    "baths": 3,
@@ -156,7 +515,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.737983,
    "listed_date": "2026-10-23",
    "listing_office": "Daniel Ravenel Sotheby's International Realty",
@@ -187,6 +546,182 @@
    "year_built": 1961,
    "zip": "29412"
   },
+  "1153 pauline ave|29412": {
+   "address": "1153 Pauline Ave, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 119,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.723724,
+   "listed_date": "2026-08-17",
+   "listing_office": "Charleston Flat Fee Real Estate",
+   "listing_type": "Standard",
+   "lon": -79.96465,
+   "lot_sqft": 17860,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26023409",
+   "mls_numbers": [
+    "26023409"
+   ],
+   "original_price": 529500,
+   "price": 529500,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 529500
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:58:43.180Z",
+   "sqft": 1319,
+   "status": "Active",
+   "street": "1153 Pauline Ave",
+   "tracking": "active",
+   "year_built": 1955,
+   "zip": "29412"
+  },
+  "1176 winborn dr|29412": {
+   "address": "1176 Winborn Dr, Charleston, SC 29412",
+   "baths": 1.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 76,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.739509,
+   "listed_date": "2026-09-29",
+   "listing_office": "Carolina One Real Estate - Downtown",
+   "listing_type": "Standard",
+   "lon": -79.944944,
+   "lot_sqft": 13504,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26027039",
+   "mls_numbers": [
+    "26027039"
+   ],
+   "original_price": 475000,
+   "price": 475000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 475000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:27:09.149Z",
+   "sqft": 1412,
+   "status": "Active",
+   "street": "1176 Winborn Dr",
+   "tracking": "active",
+   "year_built": 1963,
+   "zip": "29412"
+  },
+  "1179 landsdowne dr|29412": {
+   "address": "1179 Landsdowne Dr, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 136,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.723866,
+   "listed_date": "2026-07-31",
+   "listing_office": "Jeff Cook Real Estate LPT Realty",
+   "listing_type": "Standard",
+   "lon": -79.954682,
+   "lot_sqft": 9148,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26021848",
+   "mls_numbers": [
+    "26021848"
+   ],
+   "original_price": 564900,
+   "price": 564900,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 564900
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:06:49.904Z",
+   "sqft": 1215,
+   "status": "Active",
+   "street": "1179 Landsdowne Dr",
+   "tracking": "active",
+   "year_built": 1991,
+   "zip": "29412"
+  },
+  "1231 oakcrest dr|29412": {
+   "address": "1231 Oakcrest Dr, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 44,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside price range"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.720524,
+   "listed_date": "2026-10-31",
+   "listing_office": "Agentowned Preferred Group",
+   "listing_type": "Standard",
+   "lon": -79.958734,
+   "lot_sqft": 11761,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26029638",
+   "mls_numbers": [
+    "26029638"
+   ],
+   "original_price": 875000,
+   "price": 875000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 875000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T08:34:30.657Z",
+   "sqft": 1700,
+   "status": "Active",
+   "street": "1231 Oakcrest Dr",
+   "tracking": "active",
+   "year_built": 1968,
+   "zip": "29412"
+  },
   "1263 honeysuckle ln|29412": {
    "address": "1263 Honeysuckle Ln, Charleston, SC 29412",
    "baths": 2,
@@ -203,7 +738,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.727039,
    "listed_date": "2026-09-16",
    "listing_office": "EXP Realty LLC",
@@ -234,6 +769,94 @@
    "year_built": 1969,
    "zip": "29412"
   },
+  "1328 hermitage ave|29412": {
+   "address": "1328 Hermitage Ave, Charleston, SC 29412",
+   "baths": 3,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 7,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.730494,
+   "listed_date": "2026-12-07",
+   "listing_office": "Bradley O'Mara Real Estate",
+   "listing_type": "Standard",
+   "lon": -79.952544,
+   "lot_sqft": 10019,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26032060",
+   "mls_numbers": [
+    "26032060"
+   ],
+   "original_price": 689000,
+   "price": 689000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 689000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T05:15:21.799Z",
+   "sqft": 1456,
+   "status": "Active",
+   "street": "1328 Hermitage Ave",
+   "tracking": "active",
+   "year_built": 1964,
+   "zip": "29412"
+  },
+  "1429 westwood dr|29412": {
+   "address": "1429 Westwood Dr, Charleston, SC 29412",
+   "baths": 1.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 2,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.713716,
+   "listed_date": "2026-12-12",
+   "listing_office": "The Elite Realty Group Of Sc, Llc",
+   "listing_type": "Standard",
+   "lon": -79.962563,
+   "lot_sqft": 9583,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26032387",
+   "mls_numbers": [
+    "26032387"
+   ],
+   "original_price": 415000,
+   "price": 415000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 415000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T05:15:21.766Z",
+   "sqft": 1450,
+   "status": "Active",
+   "street": "1429 Westwood Dr",
+   "tracking": "active",
+   "year_built": 1971,
+   "zip": "29412"
+  },
   "1486 springwater ct|29412": {
    "address": "1486 Springwater Ct, Charleston, SC 29412",
    "baths": 3,
@@ -247,7 +870,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.714072,
    "listed_date": "2026-05-12",
    "listing_office": "Carolina One Real Estate - Downtown",
@@ -302,7 +925,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.72927,
    "listed_date": "2026-09-03",
    "listing_office": "Tabby Realty LLC",
@@ -347,7 +970,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.709718,
    "listed_date": "2026-11-13",
    "listing_office": "Carolina One Real Estate - Isle of Palms",
@@ -401,7 +1024,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.702989,
    "listed_date": "2026-11-02",
    "listing_office": "Realty One Group Coastal",
@@ -433,6 +1056,138 @@
    "year_built": 2018,
    "zip": "29412"
   },
+  "1527 westridge cir|29412": {
+   "address": "1527 Westridge Cir, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 13,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.709901,
+   "listed_date": "2026-12-01",
+   "listing_office": "Agentowned Charleston Group",
+   "listing_type": "Standard",
+   "lon": -79.960263,
+   "lot_sqft": 11326,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26031592",
+   "mls_numbers": [
+    "26031592"
+   ],
+   "original_price": 549000,
+   "price": 549000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 549000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T06:42:02.043Z",
+   "sqft": 1266,
+   "status": "Active",
+   "street": "1527 Westridge Cir",
+   "tracking": "active",
+   "year_built": 1965,
+   "zip": "29412"
+  },
+  "1539 kentwood cir|29412": {
+   "address": "1539 Kentwood Cir, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 122,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.725073,
+   "listed_date": "2026-08-14",
+   "listing_office": "Charleston Expert Home Sellers, LLC",
+   "listing_type": "Standard",
+   "lon": -79.960714,
+   "lot_sqft": 14375,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26023080",
+   "mls_numbers": [
+    "26023080"
+   ],
+   "original_price": 494900,
+   "price": 494900,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 494900
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:58:43.185Z",
+   "sqft": 1435,
+   "status": "Active",
+   "street": "1539 Kentwood Cir",
+   "tracking": "active",
+   "year_built": 1989,
+   "zip": "29412"
+  },
+  "1542 harborsun dr|29412": {
+   "address": "1542 Harborsun Dr, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 67,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.713374,
+   "listed_date": "2026-10-08",
+   "listing_office": "Carolina One Real Estate - Charleston Central",
+   "listing_type": "Standard",
+   "lon": -79.952507,
+   "lot_sqft": 7841,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26027861",
+   "mls_numbers": [
+    "26027861"
+   ],
+   "original_price": 565000,
+   "price": 565000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 565000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:27:09.091Z",
+   "sqft": 1561,
+   "status": "Active",
+   "street": "1542 Harborsun Dr",
+   "tracking": "active",
+   "year_built": 1996,
+   "zip": "29412"
+  },
   "1553 kentwood cir|29412": {
    "address": "1553 Kentwood Cir, Charleston, SC 29412",
    "baths": 2.5,
@@ -446,7 +1201,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.724681,
    "listed_date": "2026-10-30",
    "listing_office": "The Boulevard Company, LLC",
@@ -500,7 +1255,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.704027,
    "listed_date": "2026-07-30",
    "listing_office": "The Boulevard Company, LLC",
@@ -532,6 +1287,59 @@
    "year_built": 2017,
    "zip": "29412"
   },
+  "1618 patterson ave|29412": {
+   "address": "1618 Patterson Ave, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 88,
+   "eligible": true,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "ineligible_reasons": [],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.742334,
+   "listed_date": "2026-09-17",
+   "listing_office": "Modern + Main Realty",
+   "listing_type": "Standard",
+   "lon": -79.967153,
+   "lot_sqft": 10019,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26026013",
+   "mls_numbers": [
+    "26026013"
+   ],
+   "original_price": 650000,
+   "price": 650000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 650000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:39:01.700Z",
+   "sqft": 1848,
+   "status": "Active",
+   "street": "1618 Patterson Ave",
+   "tracking": "active",
+   "year_built": 1955,
+   "zip": "29412"
+  },
   "1619 cuffy ln|29412": {
    "address": "1619 Cuffy Ln, Charleston, SC 29412",
    "baths": 4,
@@ -555,7 +1363,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.706161,
    "listed_date": "2026-12-04",
    "listing_office": "Abode Real Estate Group LLC",
@@ -587,6 +1395,50 @@
    "year_built": 1969,
    "zip": "29412"
   },
+  "1626 wigeon ln|29412": {
+   "address": "1626 Wigeon Ln, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 269,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.688532,
+   "listed_date": "2026-03-20",
+   "listing_office": "EXP Realty LLC",
+   "listing_type": "Standard",
+   "lon": -79.956447,
+   "lot_sqft": 6098,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26007938",
+   "mls_numbers": [
+    "26007938"
+   ],
+   "original_price": 525000,
+   "price": 525000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 525000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:27:15.474Z",
+   "sqft": 1120,
+   "status": "Active",
+   "street": "1626 Wigeon Ln",
+   "tracking": "active",
+   "year_built": 1993,
+   "zip": "29412"
+  },
   "166 president st|29403": {
    "address": "166 President St, Charleston, SC 29403",
    "baths": 4,
@@ -601,7 +1453,7 @@
     "Outside James Island and Folly Beach",
     "Lot too small for a usable yard"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.789852,
    "listed_date": "2026-05-15",
    "listing_office": "AgentOwned Realty CO.",
@@ -632,6 +1484,50 @@
    "year_built": 1935,
    "zip": "29403"
   },
+  "1774 n mayflower dr|29412": {
+   "address": "1774 N Mayflower Dr, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 114,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.730586,
+   "listed_date": "2026-08-22",
+   "listing_office": "ListWithFreedom.com Inc",
+   "listing_type": "Standard",
+   "lon": -79.972167,
+   "lot_sqft": 11326,
+   "missed_runs": 0,
+   "mls_name": "MyStateMLS",
+   "mls_number": "11947541",
+   "mls_numbers": [
+    "11947541"
+   ],
+   "original_price": 590000,
+   "price": 590000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 590000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:58:43.101Z",
+   "sqft": 1340,
+   "status": "Active",
+   "street": "1774 N Mayflower Dr",
+   "tracking": "active",
+   "year_built": 1964,
+   "zip": "29412"
+  },
   "2097 utsey st|29455": {
    "address": "2097 Utsey St, Johns Island, SC 29455",
    "baths": 2.5,
@@ -645,7 +1541,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.724617,
    "listed_date": "2026-11-11",
    "listing_office": "Akers Ellis Real Estate",
@@ -689,7 +1585,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.758885,
    "listed_date": "2026-08-05",
    "listing_office": "Maven Realty",
@@ -720,6 +1616,94 @@
    "year_built": 1945,
    "zip": "29412"
   },
+  "2208 maxcy st|29412": {
+   "address": "2208 Maxcy St, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 13,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.756513,
+   "listed_date": "2026-12-01",
+   "listing_office": "Carolina One Real Estate - Daniel Island",
+   "listing_type": "Standard",
+   "lon": -79.995245,
+   "lot_sqft": 10019,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26031599",
+   "mls_numbers": [
+    "26031599"
+   ],
+   "original_price": 595000,
+   "price": 595000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 595000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T06:42:02.052Z",
+   "sqft": 1326,
+   "status": "Active",
+   "street": "2208 Maxcy St",
+   "tracking": "active",
+   "year_built": 1987,
+   "zip": "29412"
+  },
+  "2409 georgia guard dr|29455": {
+   "address": "2409 Georgia Guard Dr, Johns Island, SC 29455",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Johns Island",
+   "days_on_market": 157,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside James Island and Folly Beach"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.733521,
+   "listed_date": "2026-07-10",
+   "listing_office": "Agentowned Charleston Group",
+   "listing_type": "Standard",
+   "lon": -80.017296,
+   "lot_sqft": 7841,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26019708",
+   "mls_numbers": [
+    "26019708"
+   ],
+   "original_price": 784900,
+   "price": 784900,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 784900
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:14:20.942Z",
+   "sqft": 2184,
+   "status": "Active",
+   "street": "2409 Georgia Guard Dr",
+   "tracking": "active",
+   "year_built": 2018,
+   "zip": "29455"
+  },
   "241 woodland shores rd|29412": {
    "address": "241 Woodland Shores Rd, Charleston, SC 29412",
    "baths": 2.5,
@@ -733,7 +1717,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.760494,
    "listed_date": "2026-08-25",
    "listing_office": "The Firm Real Estate Company",
@@ -765,6 +1749,94 @@
    "year_built": 2024,
    "zip": "29412"
   },
+  "2540 private lefler dr|29455": {
+   "address": "2540 Private Lefler Dr, Johns Island, SC 29455",
+   "baths": 2,
+   "beds": 3,
+   "city": "Johns Island",
+   "days_on_market": 30,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside James Island and Folly Beach"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.732317,
+   "listed_date": "2026-11-14",
+   "listing_office": "Matt O'Neill Real Estate",
+   "listing_type": "Standard",
+   "lon": -80.022748,
+   "lot_sqft": 11326,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26030719",
+   "mls_numbers": [
+    "26030719"
+   ],
+   "original_price": 792687,
+   "price": 792687,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 792687
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T08:07:59.997Z",
+   "sqft": 2051,
+   "status": "Active",
+   "street": "2540 Private Lefler Dr",
+   "tracking": "active",
+   "year_built": 2015,
+   "zip": "29455"
+  },
+  "2627 starfish dr|29455": {
+   "address": "2627 Starfish Dr, Johns Island, SC 29455",
+   "baths": 3,
+   "beds": 3,
+   "city": "Johns Island",
+   "days_on_market": 212,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside James Island and Folly Beach"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.72683,
+   "listed_date": "2026-05-16",
+   "listing_office": "Brand Name Real Estate",
+   "listing_type": "Standard",
+   "lon": -80.014757,
+   "lot_sqft": 87556,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26014249",
+   "mls_numbers": [
+    "26014249"
+   ],
+   "original_price": 799000,
+   "price": 799000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 799000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:21:11.385Z",
+   "sqft": 2271,
+   "status": "Active",
+   "street": "2627 Starfish Dr",
+   "tracking": "active",
+   "year_built": 1983,
+   "zip": "29455"
+  },
   "27 westside dr|29412": {
    "address": "27 Westside Dr, Charleston, SC 29412",
    "baths": 3,
@@ -788,7 +1860,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.756599,
    "listed_date": "2026-08-13",
    "listing_office": "EXP Realty LLC",
@@ -834,7 +1906,7 @@
     "Living area too small",
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.702267,
    "listed_date": "2026-10-06",
    "listing_office": "Carolina One Real Estate",
@@ -865,6 +1937,101 @@
    "year_built": 1945,
    "zip": "29455"
   },
+  "290 stefan dr|29412": {
+   "address": "290 Stefan Dr, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 6,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.757589,
+   "listed_date": "2026-12-08",
+   "listing_office": "Keller Williams Realty Charleston",
+   "listing_type": "Standard",
+   "lon": -79.986304,
+   "lot_sqft": 10019,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26032136",
+   "mls_numbers": [
+    "26032136"
+   ],
+   "original_price": 530000,
+   "price": 530000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 530000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T05:15:21.842Z",
+   "sqft": 1280,
+   "status": "Active",
+   "street": "290 Stefan Dr",
+   "tracking": "active",
+   "year_built": 1999,
+   "zip": "29412"
+  },
+  "295 rebel kat ct|29412": {
+   "address": "295 Rebel Kat Ct, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 14,
+   "eligible": true,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "ineligible_reasons": [],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.7298853,
+   "listed_date": "2026-11-30",
+   "listing_office": null,
+   "listing_type": "New Construction",
+   "lon": -79.94952529999999,
+   "lot_sqft": 16988,
+   "missed_runs": 0,
+   "mls_name": null,
+   "mls_number": null,
+   "mls_numbers": [],
+   "original_price": 799990,
+   "price": 799990,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 799990
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T06:42:02.057Z",
+   "sqft": 2096,
+   "status": "Active",
+   "street": "295 Rebel Kat Ct",
+   "tracking": "active",
+   "year_built": 2026,
+   "zip": "29412"
+  },
   "307 papa charlie way|29412": {
    "address": "307 Papa Charlie Way, Charleston, SC 29412",
    "baths": 3,
@@ -878,7 +2045,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.706574,
    "listed_date": "2026-10-25",
    "listing_office": null,
@@ -921,7 +2088,7 @@
     "Outside price range",
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.7252701,
    "listed_date": "2026-11-14",
    "listing_office": null,
@@ -963,7 +2130,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.754863,
    "listed_date": "2026-09-16",
    "listing_office": "Better Homes And Gardens Real Estate Palmetto",
@@ -1007,7 +2174,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.679565,
    "listed_date": "2026-06-06",
    "listing_office": "NextHome The Agency Group",
@@ -1038,6 +2205,92 @@
    "year_built": 2022,
    "zip": "29455"
   },
+  "47 w mariners cay dr|29439": {
+   "address": "47 W Mariners Cay Dr, Folly Beach, SC 29439",
+   "baths": 2,
+   "beds": 3,
+   "city": "Folly Beach",
+   "days_on_market": 129,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.669223,
+   "listed_date": "2026-08-07",
+   "listing_office": "Dunes Properties of Charleston Inc",
+   "listing_type": "Standard",
+   "lon": -79.939581,
+   "lot_sqft": null,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26022558",
+   "mls_numbers": [
+    "26022558"
+   ],
+   "original_price": 649000,
+   "price": 649000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 649000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:06:49.893Z",
+   "sqft": 1484,
+   "status": "Active",
+   "street": "47 W Mariners Cay Dr",
+   "tracking": "active",
+   "year_built": 1982,
+   "zip": "29439"
+  },
+  "5054 hut creek rd|29455": {
+   "address": "5054 Hut Creek Rd, Johns Island, SC 29455",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Johns Island",
+   "days_on_market": 24,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside James Island and Folly Beach"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.6946999,
+   "listed_date": "2026-11-20",
+   "listing_office": null,
+   "listing_type": "New Construction",
+   "lon": -80.0131787,
+   "lot_sqft": null,
+   "missed_runs": 0,
+   "mls_name": null,
+   "mls_number": null,
+   "mls_numbers": [],
+   "original_price": 740676,
+   "price": 740676,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 740676
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T07:33:22.897Z",
+   "sqft": 2506,
+   "status": "Active",
+   "street": "5054 Hut Creek Rd",
+   "tracking": "active",
+   "year_built": 2026,
+   "zip": "29455"
+  },
   "51 colleton dr|29407": {
    "address": "51 Colleton Dr, Charleston, SC 29407",
    "baths": 2,
@@ -1052,7 +2305,7 @@
     "Living area too small",
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.776772,
    "listed_date": "2026-12-03",
    "listing_office": "Maven Realty",
@@ -1083,6 +2336,48 @@
    "year_built": 1945,
    "zip": "29407"
   },
+  "5125 hut creek rd|29455": {
+   "address": "5125 Hut Creek Rd, Johns Island, SC 29455",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Johns Island",
+   "days_on_market": 22,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside James Island and Folly Beach"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.69389,
+   "listed_date": "2026-11-22",
+   "listing_office": null,
+   "listing_type": "New Construction",
+   "lon": -80.01487,
+   "lot_sqft": null,
+   "missed_runs": 0,
+   "mls_name": null,
+   "mls_number": null,
+   "mls_numbers": [],
+   "original_price": 765967,
+   "price": 765967,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 765967
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T07:33:22.862Z",
+   "sqft": 2356,
+   "status": "Active",
+   "street": "5125 Hut Creek Rd",
+   "tracking": "active",
+   "year_built": 2027,
+   "zip": "29455"
+  },
   "5129 hut creek rd|29455": {
    "address": "5129 Hut Creek Rd, Johns Island, SC 29455",
    "baths": 3.5,
@@ -1096,7 +2391,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.6940642,
    "listed_date": "2026-12-11",
    "listing_office": null,
@@ -1125,6 +2420,59 @@
    "year_built": 2027,
    "zip": "29455"
   },
+  "528 kell pl|29412": {
+   "address": "528 Kell Pl, Charleston, SC 29412",
+   "baths": 3,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 14,
+   "eligible": true,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "ineligible_reasons": [],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.749128,
+   "listed_date": "2026-11-30",
+   "listing_office": "Three Real Estate LLC",
+   "listing_type": "Standard",
+   "lon": -79.999467,
+   "lot_sqft": 13068,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26031574",
+   "mls_numbers": [
+    "26031574"
+   ],
+   "original_price": 549000,
+   "price": 549000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 549000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T06:42:02.047Z",
+   "sqft": 1742,
+   "status": "Active",
+   "street": "528 Kell Pl",
+   "tracking": "active",
+   "year_built": 1962,
+   "zip": "29412"
+  },
   "541 saint andrews blvd|29407": {
    "address": "541 Saint Andrews Blvd, Charleston, SC 29407",
    "baths": 2,
@@ -1138,7 +2486,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.783048,
    "listed_date": "2026-10-16",
    "listing_office": "The Exchange Company, LLC",
@@ -1192,7 +2540,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.744028,
    "listed_date": "2026-12-04",
    "listing_office": "Charleston Real Estate Group",
@@ -1224,17 +2572,76 @@
    "year_built": 1952,
    "zip": "29412"
   },
+  "55 held cir|29412": {
+   "address": "55 Held Cir, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 14,
+   "eligible": true,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "ineligible_reasons": [],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.735217,
+   "listed_date": "2026-11-30",
+   "listing_office": "The Pulse Charleston",
+   "listing_type": "Standard",
+   "lon": -79.958563,
+   "lot_sqft": 10890,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26031535",
+   "mls_numbers": [
+    "26031535"
+   ],
+   "original_price": 675000,
+   "price": 675000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 675000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T06:42:02.059Z",
+   "sqft": 1762,
+   "status": "Active",
+   "street": "55 Held Cir",
+   "tracking": "active",
+   "year_built": 1984,
+   "zip": "29412"
+  },
   "601 flint st|29412": {
    "address": "601 Flint St, Charleston, SC 29412",
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
    "days_on_market": 67,
-   "eligible": true,
+   "eligible": false,
    "events": [
     {
      "date": "2026-12-12",
      "type": "new"
+    },
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "off_market",
+     "was_on_list": true
     }
    ],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -1254,7 +2661,7 @@
    "listing_type": "Standard",
    "lon": -79.97691,
    "lot_sqft": 12632,
-   "missed_runs": 1,
+   "missed_runs": 2,
    "mls_name": "CHSRegionalMLS",
    "mls_number": "26027593",
    "mls_numbers": [
@@ -1273,10 +2680,364 @@
    "source": "RentCast",
    "source_seen": "2026-12-10T09:36:31.042Z",
    "sqft": 2640,
-   "status": "Active",
+   "status": "Off market",
    "street": "601 Flint St",
-   "tracking": "stale",
+   "tracking": "off_market",
    "year_built": 1986,
+   "zip": "29412"
+  },
+  "7006 alpine bay ln|29455": {
+   "address": "7006 Alpine Bay Ln, Johns Island, SC 29455",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Johns Island",
+   "days_on_market": 2,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside James Island and Folly Beach"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.6939101,
+   "listed_date": "2026-12-12",
+   "listing_office": null,
+   "listing_type": "New Construction",
+   "lon": -80.0134943,
+   "lot_sqft": null,
+   "missed_runs": 0,
+   "mls_name": null,
+   "mls_number": null,
+   "mls_numbers": [],
+   "original_price": 746817,
+   "price": 746817,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 746817
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T05:15:21.773Z",
+   "sqft": 2506,
+   "status": "Active",
+   "street": "7006 Alpine Bay Ln",
+   "tracking": "active",
+   "year_built": 2026,
+   "zip": "29455"
+  },
+  "703 minton rd|29412": {
+   "address": "703 Minton Rd, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 21,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.7499494,
+   "listed_date": "2026-11-23",
+   "listing_office": null,
+   "listing_type": "New Construction",
+   "lon": -79.9770183,
+   "lot_sqft": null,
+   "missed_runs": 0,
+   "mls_name": null,
+   "mls_number": null,
+   "mls_numbers": [],
+   "original_price": 748076,
+   "price": 748076,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 748076
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T07:33:22.876Z",
+   "sqft": 1596,
+   "status": "Active",
+   "street": "703 Minton Rd",
+   "tracking": "active",
+   "year_built": 2026,
+   "zip": "29412"
+  },
+  "710 riverland dr|29412": {
+   "address": "710 Riverland Dr, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 166,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.742779,
+   "listed_date": "2026-07-01",
+   "listing_office": "Carolina One Real Estate",
+   "listing_type": "Standard",
+   "lon": -79.983841,
+   "lot_sqft": 8712,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26018871",
+   "mls_numbers": [
+    "26018871"
+   ],
+   "original_price": 572750,
+   "price": 572750,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 572750
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:14:20.986Z",
+   "sqft": 1462,
+   "status": "Active",
+   "street": "710 Riverland Dr",
+   "tracking": "active",
+   "year_built": 2019,
+   "zip": "29412"
+  },
+  "721 minton rd|29412": {
+   "address": "721 Minton Rd, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 42,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside price range"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.7506267,
+   "listed_date": "2026-11-02",
+   "listing_office": null,
+   "listing_type": "New Construction",
+   "lon": -79.9778897,
+   "lot_sqft": null,
+   "missed_runs": 0,
+   "mls_name": null,
+   "mls_number": null,
+   "mls_numbers": [],
+   "original_price": 863326,
+   "price": 863326,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 863326
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T08:34:30.621Z",
+   "sqft": 2454,
+   "status": "Active",
+   "street": "721 Minton Rd",
+   "tracking": "active",
+   "year_built": 2026,
+   "zip": "29412"
+  },
+  "728 gilmore ct|29412": {
+   "address": "728 Gilmore Ct, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 137,
+   "eligible": true,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-14",
+     "type": "new"
+    }
+   ],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "ineligible_reasons": [],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.736174,
+   "listed_date": "2026-07-30",
+   "listing_office": "Carolina One Real Estate",
+   "listing_type": "Standard",
+   "lon": -79.921392,
+   "lot_sqft": 11326,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26021770",
+   "mls_numbers": [
+    "26021770"
+   ],
+   "original_price": 749000,
+   "price": 749000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 749000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:06:49.914Z",
+   "sqft": 2179,
+   "status": "Active",
+   "street": "728 Gilmore Ct",
+   "tracking": "active",
+   "year_built": 1989,
+   "zip": "29412"
+  },
+  "749 beauregard st|29412": {
+   "address": "749 Beauregard St, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 104,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside price range",
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.749616,
+   "listed_date": "2026-09-01",
+   "listing_office": "Ashley Cooper Real Estate, Llc",
+   "listing_type": "Standard",
+   "lon": -79.920162,
+   "lot_sqft": 20038,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26024693",
+   "mls_numbers": [
+    "26024693"
+   ],
+   "original_price": 865000,
+   "price": 865000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 865000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:49:37.809Z",
+   "sqft": 1640,
+   "status": "Active",
+   "street": "749 Beauregard St",
+   "tracking": "active",
+   "year_built": 1972,
+   "zip": "29412"
+  },
+  "750 minton rd|29412": {
+   "address": "750 Minton Rd, James Island, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "James Island",
+   "days_on_market": 41,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Outside price range"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.7502064,
+   "listed_date": "2026-11-03",
+   "listing_office": null,
+   "listing_type": "New Construction",
+   "lon": -79.9777333,
+   "lot_sqft": null,
+   "missed_runs": 0,
+   "mls_name": null,
+   "mls_number": null,
+   "mls_numbers": [],
+   "original_price": 874927,
+   "price": 874927,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 874927
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T08:34:30.662Z",
+   "sqft": 2506,
+   "status": "Active",
+   "street": "750 Minton Rd",
+   "tracking": "active",
+   "year_built": 2026,
+   "zip": "29412"
+  },
+  "760 jordan st|29412": {
+   "address": "760 Jordan St, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 49,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.742016,
+   "listed_date": "2026-10-26",
+   "listing_office": "Keller Williams Realty Charleston",
+   "listing_type": "Standard",
+   "lon": -79.965805,
+   "lot_sqft": 10890,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26029207",
+   "mls_numbers": [
+    "26029207"
+   ],
+   "original_price": 425000,
+   "price": 425000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 425000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T08:55:59.866Z",
+   "sqft": 1147,
+   "status": "Active",
+   "street": "760 Jordan St",
+   "tracking": "active",
+   "year_built": 1964,
    "zip": "29412"
   },
   "764 creekside dr|29412": {
@@ -1293,7 +3054,7 @@
     "Outside price range",
     "Living area too small"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.729525,
    "listed_date": "2026-06-19",
    "listing_office": "King And Society Real Estate",
@@ -1324,6 +3085,182 @@
    "year_built": 1968,
    "zip": "29412"
   },
+  "789 shell sand rd|29412": {
+   "address": "789 Shell Sand Rd, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 116,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.745321,
+   "listed_date": "2026-08-20",
+   "listing_office": "William Means Real Estate, LLC",
+   "listing_type": "Standard",
+   "lon": -79.935359,
+   "lot_sqft": 4792,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26023646",
+   "mls_numbers": [
+    "26023646"
+   ],
+   "original_price": 579000,
+   "price": 579000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 579000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:58:43.117Z",
+   "sqft": 1576,
+   "status": "Active",
+   "street": "789 Shell Sand Rd",
+   "tracking": "active",
+   "year_built": 1996,
+   "zip": "29412"
+  },
+  "812 harbor pl dr|29412": {
+   "address": "812 Harbor Place Dr, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 117,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.743405,
+   "listed_date": "2026-08-19",
+   "listing_office": "Carolina One Real Estate",
+   "listing_type": "Standard",
+   "lon": -79.936054,
+   "lot_sqft": 6534,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26023564",
+   "mls_numbers": [
+    "26023564"
+   ],
+   "original_price": 699900,
+   "price": 699900,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 699900
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:58:43.126Z",
+   "sqft": 1488,
+   "status": "Active",
+   "street": "812 Harbor Place Dr",
+   "tracking": "active",
+   "year_built": 1992,
+   "zip": "29412"
+  },
+  "818 w madison ave|29412": {
+   "address": "818 W Madison Ave, Charleston, SC 29412",
+   "baths": 1.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 97,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.738658,
+   "listed_date": "2026-09-08",
+   "listing_office": "IndigoOak - Christies International Real Estate",
+   "listing_type": "Standard",
+   "lon": -79.967796,
+   "lot_sqft": 12197,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26022680",
+   "mls_numbers": [
+    "26022680"
+   ],
+   "original_price": 592500,
+   "price": 592500,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 592500
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T09:49:37.781Z",
+   "sqft": 1648,
+   "status": "Active",
+   "street": "818 W Madison Ave",
+   "tracking": "active",
+   "year_built": 1955,
+   "zip": "29412"
+  },
+  "838 targave rd|29412": {
+   "address": "838 Targave Rd, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 127,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.736398,
+   "listed_date": "2026-08-07",
+   "listing_office": "Trademark Properties, Inc",
+   "listing_type": "Standard",
+   "lon": -79.950038,
+   "lot_sqft": 14810,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26022527",
+   "mls_numbers": [
+    "26022527"
+   ],
+   "original_price": 575000,
+   "price": 575000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 575000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-11T10:14:02.030Z",
+   "sqft": 1412,
+   "status": "Active",
+   "street": "838 Targave Rd",
+   "tracking": "active",
+   "year_built": 1994,
+   "zip": "29412"
+  },
   "9 ashton st|29403": {
    "address": "9 Ashton St, Charleston, SC 29403",
    "baths": 2,
@@ -1338,7 +3275,7 @@
     "Outside price range",
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.788378,
    "listed_date": "2026-10-02",
    "listing_office": "Sweetgrass Realty Group",
@@ -1369,6 +3306,50 @@
    "year_built": 1930,
    "zip": "29403"
   },
+  "909 hood st|29412": {
+   "address": "909 Hood St, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 27,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.736159,
+   "listed_date": "2026-11-17",
+   "listing_office": "Maven Realty",
+   "listing_type": "Standard",
+   "lon": -79.948208,
+   "lot_sqft": 13939,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26030876",
+   "mls_numbers": [
+    "26030876"
+   ],
+   "original_price": 649900,
+   "price": 649900,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 649900
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T07:33:22.938Z",
+   "sqft": 1412,
+   "status": "Active",
+   "street": "909 Hood St",
+   "tracking": "active",
+   "year_built": 1959,
+   "zip": "29412"
+  },
   "991 clearspring dr|29412": {
    "address": "991 Clearspring Dr, Charleston, SC 29412",
    "baths": 2.5,
@@ -1392,7 +3373,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-14T00:24:25Z",
+   "last_verified": "2026-12-14T02:33:47Z",
    "lat": 32.69453,
    "listed_date": "2026-11-11",
    "listing_office": "EXP Realty LLC",
@@ -1422,6 +3403,50 @@
    "street": "991 Clearspring Dr",
    "tracking": "active",
    "year_built": 2004,
+   "zip": "29412"
+  },
+  "995 oakcrest dr|29412": {
+   "address": "995 Oakcrest Dr, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 159,
+   "eligible": false,
+   "events": [],
+   "first_seen": "2026-12-14T02:33:47Z",
+   "hoa_fee": null,
+   "ineligible_reasons": [
+    "Living area too small"
+   ],
+   "last_verified": "2026-12-14T02:33:47Z",
+   "lat": 32.721302,
+   "listed_date": "2026-07-08",
+   "listing_office": "Carolina One Real Estate - Long Point Road",
+   "listing_type": "Standard",
+   "lon": -79.960552,
+   "lot_sqft": 10454,
+   "missed_runs": 0,
+   "mls_name": "CHSRegionalMLS",
+   "mls_number": "26019458",
+   "mls_numbers": [
+    "26019458"
+   ],
+   "original_price": 495000,
+   "price": 495000,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 495000
+    }
+   ],
+   "property_type": "Single Family",
+   "source": "RentCast",
+   "source_seen": "2026-12-13T10:14:20.954Z",
+   "sqft": 1139,
+   "status": "Active",
+   "street": "995 Oakcrest Dr",
+   "tracking": "active",
+   "year_built": 1985,
    "zip": "29412"
   }
  }

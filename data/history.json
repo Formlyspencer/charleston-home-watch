@@ -17,20 +17,26 @@
    "median_price": 750000
   },
   "2026-12-14": {
-   "active": 9,
+   "active": 15,
    "flood_zones": [
     "AE",
     "AE",
     "AE",
-    "AE",
+    "Unverified",
+    "Unverified",
+    "Unverified",
+    "Unverified",
+    "Unverified",
+    "Unverified",
+    "Unverified",
     "X (shaded)",
     "X (shaded)",
     "X (shaded)",
     "X (unshaded)",
     "X (unshaded)"
    ],
-   "median_ppsf": 290,
-   "median_price": 750000
+   "median_ppsf": 340,
+   "median_price": 749000
   }
  }
 }

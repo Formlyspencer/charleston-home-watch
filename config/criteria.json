@@ -1,8 +1,8 @@
 {
   "price_min": 400000,
   "price_max": 800000,
-  "beds_min": 4,
-  "sqft_min": 1800,
+  "beds_min": 3,
+  "sqft_min": 1700,
   "property_types": ["Single Family"],
   "zips": ["29412", "29439"],
   "min_lot_sqft": 3000,

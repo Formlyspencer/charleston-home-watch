@@ -14,7 +14,9 @@ def cfg(name):
         return json.load(f)
 
 
-CRIT, SCORING = cfg("criteria.json"), cfg("scoring.json")
+# Fixed thresholds so the tests do not change when the family edits criteria.json.
+CRIT = dict(cfg("criteria.json"), price_min=400000, price_max=800000, beds_min=4, sqft_min=1800)
+SCORING = cfg("scoring.json")
 
 
 def home(**kw):

@@ -141,7 +141,7 @@
     "price": {
      "max": 10,
      "note": "$271 per sq ft",
-     "points": 5.6
+     "points": 5.7
     },
     "sqft": {
      "max": 5,
@@ -161,7 +161,7 @@
    },
    "sqft": 2584,
    "street": "991 Clearspring Dr",
-   "total": 27.6,
+   "total": 27.7,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -226,7 +226,7 @@
     "price": {
      "max": 10,
      "note": "$274 per sq ft",
-     "points": 4.0
+     "points": 4.1
     },
     "sqft": {
      "max": 5,
@@ -246,7 +246,7 @@
    },
    "sqft": 2846,
    "street": "1514 Grimball Rd Ext",
-   "total": 26.5,
+   "total": 26.6,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -311,7 +311,7 @@
     "price": {
      "max": 10,
      "note": "$314 per sq ft",
-     "points": 2.3
+     "points": 2.1
     },
     "sqft": {
      "max": 5,
@@ -331,7 +331,7 @@
    },
    "sqft": 2450,
    "street": "1617 Secessionville Rd",
-   "total": 24.8,
+   "total": 24.6,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -396,7 +396,7 @@
     "price": {
      "max": 10,
      "note": "$278 per sq ft",
-     "points": 3.9
+     "points": 4.1
     },
     "sqft": {
      "max": 5,
@@ -416,7 +416,7 @@
    },
    "sqft": 2640,
    "street": "601 Flint St",
-   "total": 22.4,
+   "total": 22.6,
    "total_max": 40,
    "tracking": "stale",
    "user_note": null,
@@ -481,7 +481,7 @@
     "price": {
      "max": 10,
      "note": "$290 per sq ft",
-     "points": 2.6
+     "points": 2.8
     },
     "sqft": {
      "max": 5,
@@ -501,7 +501,7 @@
    },
    "sqft": 2744,
    "street": "1504 Clark Sound Cir",
-   "total": 21.6,
+   "total": 21.8,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -681,6 +681,84 @@
    "zip": "29412"
   },
   {
+   "address": "1263 Honeysuckle Ln, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 89,
+   "events": [],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-14T00:24:25Z",
+   "lat": 32.727039,
+   "listed_date": "2026-09-16",
+   "listing_office": "EXP Realty LLC",
+   "lon": -79.950856,
+   "lot_sqft": 10454,
+   "mls_number": "26025916",
+   "neighborhood": "James Island (other)",
+   "original_price": 515000,
+   "pct": 44,
+   "photo": null,
+   "price": 515000,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 515000
+    }
+   ],
+   "price_per_sqft": 301,
+   "rank": 9,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "Flood zone not yet verified",
+     "points": 1.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$301 per sq ft",
+     "points": 5.8
+    },
+    "sqft": {
+     "max": 5,
+     "note": "1,710 sq ft",
+     "points": 1.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.24 acre lot",
+     "points": 3.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1969",
+     "points": 1.0
+    }
+   },
+   "sqft": 1710,
+   "street": "1263 Honeysuckle Ln",
+   "total": 17.8,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on yard (0.24 acre lot); weakest on size (1,710 sq ft).",
+   "yard_verified": false,
+   "year_built": 1969,
+   "zip": "29412"
+  },
+  {
    "address": "1103 Starwood Ct, Charleston, SC 29412",
    "baths": 2.5,
    "beds": 4,
@@ -711,7 +789,7 @@
    "mls_number": "26022810",
    "neighborhood": "James Island (other)",
    "original_price": 648500,
-   "pct": 42,
+   "pct": 41,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20261008162824798844000000.jpg",
    "price": 648500,
    "price_history": [
@@ -721,7 +799,7 @@
     }
    ],
    "price_per_sqft": 340,
-   "rank": 9,
+   "rank": 10,
    "scores": {
     "flood": {
      "max": 5,
@@ -736,7 +814,7 @@
     "price": {
      "max": 10,
      "note": "$340 per sq ft",
-     "points": 3.1
+     "points": 3.0
     },
     "sqft": {
      "max": 5,
@@ -756,7 +834,7 @@
    },
    "sqft": 1910,
    "street": "1103 Starwood Ct",
-   "total": 16.6,
+   "total": 16.5,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -768,16 +846,18 @@
  ],
  "meta": {
   "criteria": {
-   "beds_min": 4,
+   "beds_min": 3,
    "price_max": 800000,
    "price_min": 400000,
-   "sqft_min": 1800
+   "sqft_min": 1700
   },
-  "last_attempt": "2026-12-14T00:24:25Z",
+  "last_attempt": "2026-12-14T00:55:24Z",
   "last_success": "2026-12-14T00:24:25Z",
-  "log": [],
-  "median_ppsf": 290,
-  "median_price": 750000,
+  "log": [
+   "FEMA lookup failed for 1263 Honeysuckle Ln: The read operation timed out"
+  ],
+  "median_ppsf": 295.5,
+  "median_price": 749500.0,
   "recently_off_market": [],
   "source": "RentCast (CHS Regional MLS data)",
   "source_ok": true,

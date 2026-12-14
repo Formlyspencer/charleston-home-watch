@@ -193,13 +193,16 @@
    "beds": 4,
    "city": "Charleston",
    "days_on_market": 89,
-   "eligible": false,
+   "eligible": true,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
    "hoa_fee": null,
-   "ineligible_reasons": [
-    "Living area too small"
-   ],
+   "ineligible_reasons": [],
    "last_verified": "2026-12-14T00:24:25Z",
    "lat": 32.727039,
    "listed_date": "2026-09-16",

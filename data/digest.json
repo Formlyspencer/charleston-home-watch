@@ -1,6 +1,6 @@
 {
   "source": "Realtor's Flexmls 'Newest Listings' digest emails",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "listings": {
     "26031947": {
       "street": "544 Fort Johnson Road",
@@ -73,6 +73,48 @@
       "photo": "https://cdn.photos.sparkplatform.com/chs/20261124145242513202000000.jpg",
       "digest_date": "2026-11-25",
       "digest_price": 824000
+    },
+    "26028607": {
+      "street": "295 Rebel Kat Court",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261021181930929852000000.jpg",
+      "digest_date": "2026-10-29",
+      "digest_price": 799990
+    },
+    "26025916": {
+      "street": "1263 Honeysuckle Lane",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20260912170533692182000000.jpg",
+      "digest_date": "2026-11-20",
+      "digest_price": 515000
+    },
+    "26031574": {
+      "street": "528 Kell Place",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261130192920756466000000.jpg",
+      "digest_date": "2026-12-01",
+      "digest_price": 549000
+    },
+    "26021770": {
+      "street": "728 Gilmore Court",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20260729124025883295000000.jpg",
+      "digest_date": "2026-11-30",
+      "digest_price": 749000
+    },
+    "26026013": {
+      "street": "1618 Patterson Avenue",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20260917014553756873000000.jpg",
+      "digest_date": "2026-12-04",
+      "digest_price": 650000
+    },
+    "26031535": {
+      "street": "55 Held Circle",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261130134255326910000000.jpg",
+      "digest_date": "2026-12-01",
+      "digest_price": 675000
+    },
+    "26028013": {
+      "street": "1098 Williams Road",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261009203927644880000000.jpg",
+      "digest_date": "2026-10-10",
+      "digest_price": 749000
     }
   }
 }

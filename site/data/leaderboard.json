@@ -5,7 +5,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 12,
+   "days_on_market": 13,
    "events": [
     {
      "date": "2026-12-12",
@@ -22,7 +22,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.744028,
    "listed_date": "2026-12-04",
    "listing_office": "Charleston Real Estate Group",
@@ -163,7 +163,7 @@
    "street": "991 Clearspring Dr",
    "total": 27.9,
    "total_max": 40,
-   "tracking": "active",
+   "tracking": "stale",
    "user_note": null,
    "why": "Strongest on size (2,584 sq ft); weakest on price and value ($271 per sq ft).",
    "yard_verified": false,
@@ -175,7 +175,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 44,
+   "days_on_market": 45,
    "events": [
     {
      "date": "2026-12-12",
@@ -192,7 +192,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.702989,
    "listed_date": "2026-11-02",
    "listing_office": "Realty One Group Coastal",
@@ -260,7 +260,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 139,
+   "days_on_market": 140,
    "events": [
     {
      "date": "2026-12-12",
@@ -277,7 +277,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.704027,
    "listed_date": "2026-07-30",
    "listing_office": "The Boulevard Company, LLC",
@@ -345,7 +345,7 @@
    "baths": 3.5,
    "beds": 5,
    "city": "Charleston",
-   "days_on_market": 104,
+   "days_on_market": 105,
    "events": [
     {
      "date": "2026-12-12",
@@ -362,7 +362,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.72927,
    "listed_date": "2026-09-03",
    "listing_office": "Tabby Realty LLC",
@@ -430,7 +430,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 16,
+   "days_on_market": 17,
    "events": [
     {
      "alerted": true,
@@ -448,7 +448,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.7298853,
    "listed_date": "2026-11-30",
    "listing_office": null,
@@ -516,7 +516,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 91,
+   "days_on_market": 92,
    "events": [],
    "fenced": null,
    "first_seen": "2026-12-12T15:33:56Z",
@@ -528,7 +528,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.727039,
    "listed_date": "2026-09-16",
    "listing_office": "EXP Realty LLC",
@@ -596,7 +596,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 139,
+   "days_on_market": 140,
    "events": [
     {
      "alerted": true,
@@ -614,7 +614,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.736174,
    "listed_date": "2026-07-30",
    "listing_office": "Carolina One Real Estate",
@@ -682,7 +682,7 @@
    "baths": 3,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 16,
+   "days_on_market": 17,
    "events": [
     {
      "alerted": true,
@@ -700,7 +700,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.749128,
    "listed_date": "2026-11-30",
    "listing_office": "Three Real Estate LLC",
@@ -768,7 +768,7 @@
    "baths": 4,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 12,
+   "days_on_market": 13,
    "events": [
     {
      "date": "2026-12-12",
@@ -785,7 +785,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.706161,
    "listed_date": "2026-12-04",
    "listing_office": "Abode Real Estate Group LLC",
@@ -853,7 +853,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 125,
+   "days_on_market": 126,
    "events": [
     {
      "date": "2026-12-12",
@@ -870,7 +870,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.756599,
    "listed_date": "2026-08-13",
    "listing_office": "EXP Realty LLC",
@@ -938,7 +938,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 127,
+   "days_on_market": 128,
    "events": [
     {
      "date": "2026-12-12",
@@ -955,7 +955,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.724758,
    "listed_date": "2026-08-11",
    "listing_office": "Carolina One Real Estate",
@@ -1023,7 +1023,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 16,
+   "days_on_market": 17,
    "events": [
     {
      "alerted": true,
@@ -1041,7 +1041,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.735217,
    "listed_date": "2026-11-30",
    "listing_office": "The Pulse Charleston",
@@ -1109,7 +1109,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 90,
+   "days_on_market": 91,
    "events": [
     {
      "alerted": true,
@@ -1127,7 +1127,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.742334,
    "listed_date": "2026-09-17",
    "listing_office": "Modern + Main Realty",
@@ -1195,7 +1195,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 18,
+   "days_on_market": 19,
    "events": [
     {
      "alerted": true,
@@ -1213,7 +1213,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-16T05:06:07Z",
+   "last_verified": "2026-12-16T20:21:28Z",
    "lat": 32.731081,
    "listed_date": "2026-11-28",
    "listing_office": null,
@@ -1284,8 +1284,8 @@
    "price_min": 400000,
    "sqft_min": 1700
   },
-  "last_attempt": "2026-12-16T05:06:07Z",
-  "last_success": "2026-12-16T05:06:07Z",
+  "last_attempt": "2026-12-16T20:21:28Z",
+  "last_success": "2026-12-16T20:21:28Z",
   "log": [],
   "median_ppsf": 340,
   "median_price": 749000,

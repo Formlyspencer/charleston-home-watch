@@ -81,6 +81,27 @@
    ],
    "median_ppsf": 340,
    "median_price": 749000
+  },
+  "2026-12-17": {
+   "active": 14,
+   "flood_zones": [
+    "AE",
+    "AE",
+    "AE",
+    "AE",
+    "AE",
+    "AE",
+    "X (shaded)",
+    "X (shaded)",
+    "X (shaded)",
+    "X (shaded)",
+    "X (shaded)",
+    "X (unshaded)",
+    "X (unshaded)",
+    "X (unshaded)"
+   ],
+   "median_ppsf": 342.0,
+   "median_price": 749000.0
   }
  }
 }

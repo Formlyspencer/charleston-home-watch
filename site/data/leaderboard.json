@@ -5,7 +5,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 14,
+   "days_on_market": 15,
    "events": [
     {
      "date": "2026-12-12",
@@ -22,7 +22,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.744028,
    "listed_date": "2026-12-04",
    "listing_office": "Charleston Real Estate Group",
@@ -90,7 +90,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 46,
+   "days_on_market": 47,
    "events": [
     {
      "date": "2026-12-12",
@@ -107,7 +107,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.702989,
    "listed_date": "2026-11-02",
    "listing_office": "Realty One Group Coastal",
@@ -175,7 +175,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 141,
+   "days_on_market": 142,
    "events": [
     {
      "date": "2026-12-12",
@@ -192,7 +192,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.704027,
    "listed_date": "2026-07-30",
    "listing_office": "The Boulevard Company, LLC",
@@ -226,7 +226,7 @@
     "price": {
      "max": 10,
      "note": "$314 per sq ft",
-     "points": 3.9
+     "points": 4.0
     },
     "sqft": {
      "max": 5,
@@ -246,7 +246,7 @@
    },
    "sqft": 2450,
    "street": "1617 Secessionville Rd",
-   "total": 26.4,
+   "total": 26.5,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -260,7 +260,7 @@
    "baths": 3.5,
    "beds": 5,
    "city": "Charleston",
-   "days_on_market": 106,
+   "days_on_market": 107,
    "events": [
     {
      "date": "2026-12-12",
@@ -277,7 +277,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.72927,
    "listed_date": "2026-09-03",
    "listing_office": "Tabby Realty LLC",
@@ -341,11 +341,91 @@
    "zip": "29412"
   },
   {
+   "address": "1263 Honeysuckle Ln, Charleston, SC 29412",
+   "baths": 2,
+   "beds": 4,
+   "city": "Charleston",
+   "days_on_market": 94,
+   "events": [],
+   "fenced": null,
+   "first_seen": "2026-12-12T15:33:56Z",
+   "flood": {
+    "bfe": null,
+    "checked": "2026-12-14",
+    "sfha": false,
+    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
+    "zone": "X (shaded)"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-18T16:50:52Z",
+   "lat": 32.727039,
+   "listed_date": "2026-09-16",
+   "listing_office": "EXP Realty LLC",
+   "lon": -79.950856,
+   "lot_sqft": 10454,
+   "mls_number": "26025916",
+   "neighborhood": "James Island (other)",
+   "original_price": 515000,
+   "pct": 56,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20260912170533692182000000.jpg",
+   "price": 515000,
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 515000
+    }
+   ],
+   "price_per_sqft": 301,
+   "rank": 5,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "FEMA zone X (shaded)",
+     "points": 4.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$301 per sq ft",
+     "points": 7.5
+    },
+    "sqft": {
+     "max": 5,
+     "note": "1,710 sq ft",
+     "points": 1.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.24 acre lot",
+     "points": 3.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 1969",
+     "points": 1.0
+    }
+   },
+   "sqft": 1710,
+   "street": "1263 Honeysuckle Ln",
+   "total": 22.5,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on flood risk (FEMA zone X (shaded)); weakest on size (1,710 sq ft).",
+   "yard_verified": false,
+   "year_built": 1969,
+   "zip": "29412"
+  },
+  {
    "address": "295 Rebel Kat Ct, Charleston, SC 29412",
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 18,
+   "days_on_market": 19,
    "events": [
     {
      "alerted": true,
@@ -363,7 +443,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.7298853,
    "listed_date": "2026-11-30",
    "listing_office": null,
@@ -382,7 +462,7 @@
     }
    ],
    "price_per_sqft": 382,
-   "rank": 5,
+   "rank": 6,
    "scores": {
     "flood": {
      "max": 5,
@@ -427,91 +507,11 @@
    "zip": "29412"
   },
   {
-   "address": "1263 Honeysuckle Ln, Charleston, SC 29412",
-   "baths": 2,
-   "beds": 4,
-   "city": "Charleston",
-   "days_on_market": 93,
-   "events": [],
-   "fenced": null,
-   "first_seen": "2026-12-12T15:33:56Z",
-   "flood": {
-    "bfe": null,
-    "checked": "2026-12-14",
-    "sfha": false,
-    "source": "FEMA National Flood Hazard Layer, queried at the home's coordinates",
-    "zone": "X (shaded)"
-   },
-   "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
-   "lat": 32.727039,
-   "listed_date": "2026-09-16",
-   "listing_office": "EXP Realty LLC",
-   "lon": -79.950856,
-   "lot_sqft": 10454,
-   "mls_number": "26025916",
-   "neighborhood": "James Island (other)",
-   "original_price": 515000,
-   "pct": 56,
-   "photo": "https://cdn.photos.sparkplatform.com/chs/20260912170533692182000000.jpg",
-   "price": 515000,
-   "price_history": [
-    {
-     "date": "2026-12-12",
-     "price": 515000
-    }
-   ],
-   "price_per_sqft": 301,
-   "rank": 6,
-   "scores": {
-    "flood": {
-     "max": 5,
-     "note": "FEMA zone X (shaded)",
-     "points": 4.0
-    },
-    "neighborhood": {
-     "max": 10,
-     "note": "James Island (other)",
-     "points": 6.0
-    },
-    "price": {
-     "max": 10,
-     "note": "$301 per sq ft",
-     "points": 7.4
-    },
-    "sqft": {
-     "max": 5,
-     "note": "1,710 sq ft",
-     "points": 1.0
-    },
-    "yard": {
-     "max": 5,
-     "note": "0.24 acre lot",
-     "points": 3.0
-    },
-    "year": {
-     "max": 5,
-     "note": "Built 1969",
-     "points": 1.0
-    }
-   },
-   "sqft": 1710,
-   "street": "1263 Honeysuckle Ln",
-   "total": 22.4,
-   "total_max": 40,
-   "tracking": "active",
-   "user_note": null,
-   "why": "Strongest on flood risk (FEMA zone X (shaded)); weakest on size (1,710 sq ft).",
-   "yard_verified": false,
-   "year_built": 1969,
-   "zip": "29412"
-  },
-  {
    "address": "728 Gilmore Ct, Charleston, SC 29412",
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 141,
+   "days_on_market": 142,
    "events": [
     {
      "alerted": true,
@@ -529,7 +529,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.736174,
    "listed_date": "2026-07-30",
    "listing_office": "Carolina One Real Estate",
@@ -538,7 +538,7 @@
    "mls_number": "26021770",
    "neighborhood": "James Island (other)",
    "original_price": 749000,
-   "pct": 52,
+   "pct": 53,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20260729124025883295000000.jpg",
    "price": 749000,
    "price_history": [
@@ -563,7 +563,7 @@
     "price": {
      "max": 10,
      "note": "$344 per sq ft",
-     "points": 2.9
+     "points": 3.1
     },
     "sqft": {
      "max": 5,
@@ -583,7 +583,7 @@
    },
    "sqft": 2179,
    "street": "728 Gilmore Ct",
-   "total": 20.9,
+   "total": 21.1,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -593,11 +593,95 @@
    "zip": "29412"
   },
   {
+   "address": "1102 Williams Rd, Charleston, SC 29412",
+   "baths": 2.5,
+   "beds": 3,
+   "city": "Charleston",
+   "days_on_market": 2,
+   "events": [
+    {
+     "alerted": true,
+     "date": "2026-12-18",
+     "type": "new"
+    }
+   ],
+   "fenced": null,
+   "first_seen": "2026-12-18T16:50:52Z",
+   "flood": {
+    "bfe": null,
+    "sfha": null,
+    "zone": "Unverified"
+   },
+   "hoa_fee": null,
+   "last_verified": "2026-12-18T16:50:52Z",
+   "lat": 32.731234,
+   "listed_date": "2026-12-17",
+   "listing_office": "HQ Real Estate Llc",
+   "lon": -79.940645,
+   "lot_sqft": 15246,
+   "mls_number": "26032624",
+   "neighborhood": "James Island (other)",
+   "original_price": 724900,
+   "pct": 52,
+   "photo": null,
+   "price": 724900,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 724900
+    }
+   ],
+   "price_per_sqft": 362,
+   "rank": 8,
+   "scores": {
+    "flood": {
+     "max": 5,
+     "note": "Flood zone not yet verified",
+     "points": 1.0
+    },
+    "neighborhood": {
+     "max": 10,
+     "note": "James Island (other)",
+     "points": 6.0
+    },
+    "price": {
+     "max": 10,
+     "note": "$362 per sq ft",
+     "points": 2.0
+    },
+    "sqft": {
+     "max": 5,
+     "note": "2,000 sq ft",
+     "points": 2.0
+    },
+    "yard": {
+     "max": 5,
+     "note": "0.35 acre lot",
+     "points": 5.0
+    },
+    "year": {
+     "max": 5,
+     "note": "Built 2026",
+     "points": 5.0
+    }
+   },
+   "sqft": 2000,
+   "street": "1102 Williams Rd",
+   "total": 21.0,
+   "total_max": 40,
+   "tracking": "active",
+   "user_note": null,
+   "why": "Strongest on age (Built 2026); weakest on price and value ($362 per sq ft).",
+   "yard_verified": false,
+   "year_built": 2026,
+   "zip": "29412"
+  },
+  {
    "address": "528 Kell Pl, Charleston, SC 29412",
    "baths": 3,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 18,
+   "days_on_market": 19,
    "events": [
     {
      "alerted": true,
@@ -615,7 +699,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.749128,
    "listed_date": "2026-11-30",
    "listing_office": "Three Real Estate LLC",
@@ -634,7 +718,7 @@
     }
    ],
    "price_per_sqft": 315,
-   "rank": 8,
+   "rank": 9,
    "scores": {
     "flood": {
      "max": 5,
@@ -649,7 +733,7 @@
     "price": {
      "max": 10,
      "note": "$315 per sq ft",
-     "points": 6.2
+     "points": 6.4
     },
     "sqft": {
      "max": 5,
@@ -669,7 +753,7 @@
    },
    "sqft": 1742,
    "street": "528 Kell Pl",
-   "total": 20.7,
+   "total": 20.9,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -683,7 +767,7 @@
    "baths": 4,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 14,
+   "days_on_market": 15,
    "events": [
     {
      "date": "2026-12-12",
@@ -700,7 +784,7 @@
     "zone": "X (unshaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.706161,
    "listed_date": "2026-12-04",
    "listing_office": "Abode Real Estate Group LLC",
@@ -719,7 +803,7 @@
     }
    ],
    "price_per_sqft": 362,
-   "rank": 9,
+   "rank": 10,
    "scores": {
     "flood": {
      "max": 5,
@@ -734,7 +818,7 @@
     "price": {
      "max": 10,
      "note": "$362 per sq ft",
-     "points": 1.8
+     "points": 2.1
     },
     "sqft": {
      "max": 5,
@@ -754,11 +838,11 @@
    },
    "sqft": 2069,
    "street": "1619 Cuffy Ln",
-   "total": 19.8,
+   "total": 20.1,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
-   "why": "Strongest on flood risk (FEMA zone X (unshaded)); weakest on price and value ($362 per sq ft).",
+   "why": "Strongest on flood risk (FEMA zone X (unshaded)); weakest on age (Built 1969).",
    "yard_verified": false,
    "year_built": 1969,
    "zip": "29412"
@@ -768,7 +852,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 127,
+   "days_on_market": 128,
    "events": [
     {
      "date": "2026-12-12",
@@ -785,7 +869,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.756599,
    "listed_date": "2026-08-13",
    "listing_office": "EXP Realty LLC",
@@ -804,7 +888,7 @@
     }
    ],
    "price_per_sqft": 354,
-   "rank": 10,
+   "rank": 11,
    "scores": {
     "flood": {
      "max": 5,
@@ -819,7 +903,7 @@
     "price": {
      "max": 10,
      "note": "$354 per sq ft",
-     "points": 2.2
+     "points": 2.4
     },
     "sqft": {
      "max": 5,
@@ -839,7 +923,7 @@
    },
    "sqft": 2116,
    "street": "27 Westside Dr",
-   "total": 19.2,
+   "total": 19.4,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -853,7 +937,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 129,
+   "days_on_market": 130,
    "events": [
     {
      "date": "2026-12-12",
@@ -870,7 +954,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.724758,
    "listed_date": "2026-08-11",
    "listing_office": "Carolina One Real Estate",
@@ -879,7 +963,7 @@
    "mls_number": "26022810",
    "neighborhood": "James Island (other)",
    "original_price": 648500,
-   "pct": 45,
+   "pct": 46,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20261008162824798844000000.jpg",
    "price": 648500,
    "price_history": [
@@ -889,7 +973,7 @@
     }
    ],
    "price_per_sqft": 340,
-   "rank": 11,
+   "rank": 12,
    "scores": {
     "flood": {
      "max": 5,
@@ -904,7 +988,7 @@
     "price": {
      "max": 10,
      "note": "$340 per sq ft",
-     "points": 4.6
+     "points": 4.8
     },
     "sqft": {
      "max": 5,
@@ -924,7 +1008,7 @@
    },
    "sqft": 1910,
    "street": "1103 Starwood Ct",
-   "total": 18.1,
+   "total": 18.3,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -938,7 +1022,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 18,
+   "days_on_market": 19,
    "events": [
     {
      "alerted": true,
@@ -956,7 +1040,7 @@
     "zone": "X (shaded)"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.735217,
    "listed_date": "2026-11-30",
    "listing_office": "The Pulse Charleston",
@@ -975,7 +1059,7 @@
     }
    ],
    "price_per_sqft": 383,
-   "rank": 12,
+   "rank": 13,
    "scores": {
     "flood": {
      "max": 5,
@@ -1024,7 +1108,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 92,
+   "days_on_market": 93,
    "events": [
     {
      "alerted": true,
@@ -1042,7 +1126,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.742334,
    "listed_date": "2026-09-17",
    "listing_office": "Modern + Main Realty",
@@ -1051,7 +1135,7 @@
    "mls_number": "26026013",
    "neighborhood": "James Island (other)",
    "original_price": 650000,
-   "pct": 43,
+   "pct": 44,
    "photo": "https://cdn.photos.sparkplatform.com/chs/20260917014553756873000000.jpg",
    "price": 650000,
    "price_history": [
@@ -1061,7 +1145,7 @@
     }
    ],
    "price_per_sqft": 352,
-   "rank": 13,
+   "rank": 14,
    "scores": {
     "flood": {
      "max": 5,
@@ -1076,7 +1160,7 @@
     "price": {
      "max": 10,
      "note": "$352 per sq ft",
-     "points": 3.8
+     "points": 4.0
     },
     "sqft": {
      "max": 5,
@@ -1096,7 +1180,7 @@
    },
    "sqft": 1848,
    "street": "1618 Patterson Ave",
-   "total": 17.3,
+   "total": 17.5,
    "total_max": 40,
    "tracking": "active",
    "user_note": null,
@@ -1110,7 +1194,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 20,
+   "days_on_market": 21,
    "events": [
     {
      "alerted": true,
@@ -1128,7 +1212,7 @@
     "zone": "AE"
    },
    "hoa_fee": null,
-   "last_verified": "2026-12-17T17:15:22Z",
+   "last_verified": "2026-12-18T16:50:52Z",
    "lat": 32.731081,
    "listed_date": "2026-11-28",
    "listing_office": null,
@@ -1147,7 +1231,7 @@
     }
    ],
    "price_per_sqft": 374,
-   "rank": 14,
+   "rank": 15,
    "scores": {
     "flood": {
      "max": 5,
@@ -1199,11 +1283,13 @@
    "price_min": 400000,
    "sqft_min": 1700
   },
-  "last_attempt": "2026-12-17T17:15:22Z",
-  "last_success": "2026-12-17T17:15:22Z",
-  "log": [],
-  "median_ppsf": 342.0,
-  "median_price": 749000.0,
+  "last_attempt": "2026-12-18T16:50:52Z",
+  "last_success": "2026-12-18T16:50:52Z",
+  "log": [
+   "FEMA lookup failed for 1102 Williams Rd: <urlopen error [Errno 104] Connection reset by peer>"
+  ],
+  "median_ppsf": 344,
+  "median_price": 749000,
   "recently_off_market": [
    {
     "date": "2026-12-17",

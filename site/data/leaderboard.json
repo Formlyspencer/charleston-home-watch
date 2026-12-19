@@ -623,7 +623,7 @@
    "neighborhood": "James Island (other)",
    "original_price": 724900,
    "pct": 52,
-   "photo": null,
+   "photo": "https://cdn.photos.sparkplatform.com/chs/20261217130949615971000000.jpg",
    "price": 724900,
    "price_history": [
     {
@@ -1283,7 +1283,7 @@
    "price_min": 400000,
    "sqft_min": 1700
   },
-  "last_attempt": "2026-12-18T16:50:52Z",
+  "last_attempt": "2026-12-19T12:10:34Z",
   "last_success": "2026-12-18T16:50:52Z",
   "log": [
    "FEMA lookup failed for 1102 Williams Rd: <urlopen error [Errno 104] Connection reset by peer>"

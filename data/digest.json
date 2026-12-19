@@ -1,6 +1,6 @@
 {
   "source": "Realtor's Flexmls 'Newest Listings' digest emails",
-  "updated": "2026-12-14",
+  "updated": "2026-12-19",
   "listings": {
     "26031947": {
       "street": "544 Fort Johnson Road",
@@ -115,6 +115,12 @@
       "photo": "https://cdn.photos.sparkplatform.com/chs/20261009203927644880000000.jpg",
       "digest_date": "2026-10-10",
       "digest_price": 749000
+    },
+    "26032624": {
+      "street": "1102 Williams Road",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261217130949615971000000.jpg",
+      "digest_date": "2026-12-18",
+      "digest_price": 724900
     }
   }
 }

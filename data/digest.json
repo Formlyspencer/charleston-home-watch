@@ -1,6 +1,6 @@
 {
   "source": "Realtor's Flexmls 'Newest Listings' digest emails",
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "listings": {
     "26031947": {
       "street": "544 Fort Johnson Road",
@@ -121,6 +121,18 @@
       "photo": "https://cdn.photos.sparkplatform.com/chs/20261217130949615971000000.jpg",
       "digest_date": "2026-12-18",
       "digest_price": 724900
+    },
+    "26032790": {
+      "street": "1759 Crystal Lake Drive",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261102191820718985000000.jpg",
+      "digest_date": "2026-12-22",
+      "digest_price": 549999
+    },
+    "26032840": {
+      "street": "693 Gregg Drive",
+      "photo": "https://cdn.photos.sparkplatform.com/chs/20261221164854231254000000.jpg",
+      "digest_date": "2026-12-22",
+      "digest_price": 725000
     }
   }
 }

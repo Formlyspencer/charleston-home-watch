@@ -20,7 +20,7 @@
    "listing_type": "Standard",
    "lon": -79.966536,
    "lot_sqft": 16117,
-   "missed_runs": 0,
+   "missed_runs": 1,
    "mls_name": "CHSRegionalMLS",
    "mls_number": "26027748",
    "mls_numbers": [
@@ -40,7 +40,7 @@
    "sqft": 1428,
    "status": "Active",
    "street": "1010 Bradford Ave",
-   "tracking": "active",
+   "tracking": "stale",
    "year_built": 1965,
    "zip": "29412"
   },
@@ -49,7 +49,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 44,
+   "days_on_market": 45,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -57,7 +57,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.729633,
    "listed_date": "2026-11-18",
    "listing_office": "EXP Realty LLC",
@@ -80,7 +80,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:14:36.348Z",
+   "source_seen": "2027-01-01T08:19:41.279Z",
    "sqft": 1395,
    "status": "Active",
    "street": "1018 Bradford Ave",
@@ -93,7 +93,7 @@
    "baths": 3,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 92,
+   "days_on_market": 93,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -101,7 +101,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.728344,
    "listed_date": "2026-10-01",
    "listing_office": "iSaveRealty",
@@ -124,7 +124,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:25:36.525Z",
+   "source_seen": "2027-01-01T09:25:22.496Z",
    "sqft": 1600,
    "status": "Active",
    "street": "1038 Farmington Rd",
@@ -137,7 +137,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 32,
+   "days_on_market": 33,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -145,7 +145,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.707473,
    "listed_date": "2026-11-30",
    "listing_office": "Better Homes And Gardens Real Estate Palmetto",
@@ -168,7 +168,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T07:43:23.533Z",
+   "source_seen": "2027-01-01T07:50:40.724Z",
    "sqft": 2278,
    "status": "Active",
    "street": "1048 Hills Plantation Dr",
@@ -181,7 +181,7 @@
    "baths": 2,
    "beds": 3,
    "city": "James Island",
-   "days_on_market": 171,
+   "days_on_market": 172,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -189,7 +189,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.726672,
    "listed_date": "2026-07-14",
    "listing_office": "Coldwell Banker Realty",
@@ -212,7 +212,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:01:41.373Z",
+   "source_seen": "2027-01-01T09:58:52.080Z",
    "sqft": 1350,
    "status": "Active",
    "street": "1060 Pauline Ave",
@@ -225,7 +225,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 38,
+   "days_on_market": 39,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -233,7 +233,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.727884,
    "listed_date": "2026-11-24",
    "listing_office": "Carolina One Real Estate",
@@ -256,7 +256,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:14:36.309Z",
+   "source_seen": "2027-01-01T08:19:41.168Z",
    "sqft": 1021,
    "status": "Active",
    "street": "1062 Secessionville Rd",
@@ -269,7 +269,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 56,
+   "days_on_market": 57,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -277,7 +277,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.707305,
    "listed_date": "2026-11-06",
    "listing_office": "Agentowned Preferred Group",
@@ -300,7 +300,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:57:39.437Z",
+   "source_seen": "2027-01-01T08:59:24.255Z",
    "sqft": 1285,
    "status": "Active",
    "street": "1082 Old Battery Cir",
@@ -313,7 +313,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 96,
+   "days_on_market": 97,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -321,7 +321,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.724539,
    "listed_date": "2026-09-27",
    "listing_office": "Factotum Real Estate, Llc",
@@ -344,7 +344,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:36:38.260Z",
+   "source_seen": "2027-01-01T09:35:33.735Z",
    "sqft": 1321,
    "status": "Active",
    "street": "1083 Oakcrest Dr",
@@ -357,7 +357,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 34,
+   "days_on_market": 35,
    "eligible": true,
    "events": [
     {
@@ -376,7 +376,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.731081,
    "listed_date": "2026-11-28",
    "listing_office": null,
@@ -397,7 +397,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T07:43:23.545Z",
+   "source_seen": "2027-01-01T07:50:40.735Z",
    "sqft": 2000,
    "status": "Active",
    "street": "1098 Williams Rd",
@@ -410,7 +410,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 15,
+   "days_on_market": 16,
    "eligible": true,
    "events": [
     {
@@ -429,7 +429,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.731234,
    "listed_date": "2026-12-17",
    "listing_office": "HQ Real Estate Llc",
@@ -453,7 +453,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T06:59:09.985Z",
+   "source_seen": "2027-01-01T07:10:18.646Z",
    "sqft": 2000,
    "status": "Active",
    "street": "1102 Williams Rd",
@@ -466,7 +466,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 143,
+   "days_on_market": 144,
    "eligible": true,
    "events": [
     {
@@ -484,7 +484,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.724758,
    "listed_date": "2026-08-11",
    "listing_office": "Carolina One Real Estate",
@@ -508,7 +508,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.142Z",
+   "source_seen": "2027-01-01T09:51:51.549Z",
    "sqft": 1910,
    "status": "Active",
    "street": "1103 Starwood Ct",
@@ -521,7 +521,7 @@
    "baths": 1,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 287,
+   "days_on_market": 288,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -529,7 +529,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.728356,
    "listed_date": "2026-03-20",
    "listing_office": "Carolina One Real Estate",
@@ -552,7 +552,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:14:29.446Z",
+   "source_seen": "2027-01-01T10:10:25.734Z",
    "sqft": 1100,
    "status": "Active",
    "street": "1120 Fort Johnson Rd",
@@ -565,7 +565,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 70,
+   "days_on_market": 71,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -573,7 +573,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.737983,
    "listed_date": "2026-10-23",
    "listing_office": "Daniel Ravenel Sotheby's International Realty",
@@ -596,7 +596,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:12:44.968Z",
+   "source_seen": "2027-01-01T09:13:26.948Z",
    "sqft": 1475,
    "status": "Active",
    "street": "1129 Quail Dr",
@@ -609,7 +609,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 137,
+   "days_on_market": 138,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -617,7 +617,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.723724,
    "listed_date": "2026-08-17",
    "listing_office": "Charleston Flat Fee Real Estate",
@@ -640,7 +640,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.121Z",
+   "source_seen": "2027-01-01T09:51:51.516Z",
    "sqft": 1319,
    "status": "Active",
    "street": "1153 Pauline Ave",
@@ -704,7 +704,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 154,
+   "days_on_market": 155,
    "eligible": false,
    "events": [
     {
@@ -720,7 +720,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.723866,
    "listed_date": "2026-07-31",
    "listing_office": "Jeff Cook Real Estate LPT Realty",
@@ -747,7 +747,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.256Z",
+   "source_seen": "2027-01-01T09:51:51.600Z",
    "sqft": 1215,
    "status": "Active",
    "street": "1179 Landsdowne Dr",
@@ -760,7 +760,7 @@
    "baths": 3,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 79,
+   "days_on_market": 80,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-30T18:34:00Z",
@@ -768,7 +768,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.737566,
    "listed_date": "2026-10-14",
    "listing_office": "Carolina One Real Estate",
@@ -791,7 +791,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:12:45.034Z",
+   "source_seen": "2027-01-01T09:13:27.041Z",
    "sqft": 2186,
    "status": "Active",
    "street": "1222 Taliaferro Ave",
@@ -855,7 +855,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 107,
+   "days_on_market": 108,
    "eligible": true,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -868,7 +868,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.727039,
    "listed_date": "2026-09-16",
    "listing_office": "EXP Realty LLC",
@@ -892,7 +892,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:36:38.338Z",
+   "source_seen": "2027-01-01T09:35:33.817Z",
    "sqft": 1710,
    "status": "Active",
    "street": "1263 Honeysuckle Ln",
@@ -905,7 +905,7 @@
    "baths": 3,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 25,
+   "days_on_market": 26,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -913,7 +913,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.730494,
    "listed_date": "2026-12-07",
    "listing_office": "Bradley O'Mara Real Estate",
@@ -936,7 +936,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T06:59:10.076Z",
+   "source_seen": "2027-01-01T07:50:40.647Z",
    "sqft": 1456,
    "status": "Active",
    "street": "1328 Hermitage Ave",
@@ -949,7 +949,7 @@
    "baths": 1.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 20,
+   "days_on_market": 21,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -957,7 +957,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.713716,
    "listed_date": "2026-12-12",
    "listing_office": "The Elite Realty Group Of Sc, Llc",
@@ -980,7 +980,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T06:59:10.009Z",
+   "source_seen": "2027-01-01T07:10:18.645Z",
    "sqft": 1450,
    "status": "Active",
    "street": "1429 Westwood Dr",
@@ -993,7 +993,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 233,
+   "days_on_market": 235,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -1001,7 +1001,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.714072,
    "listed_date": "2026-05-12",
    "listing_office": "Carolina One Real Estate - Downtown",
@@ -1025,7 +1025,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-30T10:12:07.571Z",
+   "source_seen": "2027-01-01T10:04:57.125Z",
    "sqft": 1931,
    "status": "Active",
    "street": "1486 Springwater Ct",
@@ -1056,7 +1056,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.72927,
    "listed_date": "2026-09-03",
    "listing_office": "Tabby Realty LLC",
@@ -1095,7 +1095,14 @@
    "city": "Charleston",
    "days_on_market": 46,
    "eligible": false,
-   "events": [],
+   "events": [
+    {
+     "alerted": true,
+     "date": "2027-01-01",
+     "type": "off_market",
+     "was_on_list": false
+    }
+   ],
    "first_seen": "2026-12-12T15:33:56Z",
    "hoa_fee": null,
    "ineligible_reasons": [
@@ -1108,7 +1115,7 @@
    "listing_type": "Standard",
    "lon": -79.959209,
    "lot_sqft": 9583,
-   "missed_runs": 1,
+   "missed_runs": 2,
    "mls_name": "CHSRegionalMLS",
    "mls_number": "26030576",
    "mls_numbers": [
@@ -1126,9 +1133,9 @@
    "source": "RentCast",
    "source_seen": "2026-12-28T08:29:38.693Z",
    "sqft": 1405,
-   "status": "Active",
+   "status": "Off market",
    "street": "1512 Westridge Cir",
-   "tracking": "stale",
+   "tracking": "off_market",
    "year_built": 1965,
    "zip": "29412"
   },
@@ -1137,7 +1144,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 60,
+   "days_on_market": 61,
    "eligible": true,
    "events": [
     {
@@ -1155,7 +1162,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.702989,
    "listed_date": "2026-11-02",
    "listing_office": "Realty One Group Coastal",
@@ -1179,7 +1186,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:57:39.466Z",
+   "source_seen": "2027-01-01T08:59:24.275Z",
    "sqft": 2846,
    "status": "Active",
    "street": "1514 Grimball Rd Ext",
@@ -1194,7 +1201,14 @@
    "city": "Charleston",
    "days_on_market": 28,
    "eligible": false,
-   "events": [],
+   "events": [
+    {
+     "alerted": true,
+     "date": "2027-01-01",
+     "type": "off_market",
+     "was_on_list": false
+    }
+   ],
    "first_seen": "2026-12-14T02:33:47Z",
    "hoa_fee": null,
    "ineligible_reasons": [
@@ -1207,7 +1221,7 @@
    "listing_type": "Standard",
    "lon": -79.960263,
    "lot_sqft": 11326,
-   "missed_runs": 1,
+   "missed_runs": 2,
    "mls_name": "CHSRegionalMLS",
    "mls_number": "26031592",
    "mls_numbers": [
@@ -1225,9 +1239,9 @@
    "source": "RentCast",
    "source_seen": "2026-12-28T07:27:36.472Z",
    "sqft": 1266,
-   "status": "Active",
+   "status": "Off market",
    "street": "1527 Westridge Cir",
-   "tracking": "stale",
+   "tracking": "off_market",
    "year_built": 1965,
    "zip": "29412"
   },
@@ -1236,7 +1250,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 140,
+   "days_on_market": 141,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -1244,7 +1258,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.725073,
    "listed_date": "2026-08-14",
    "listing_office": "Charleston Expert Home Sellers, LLC",
@@ -1267,7 +1281,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.130Z",
+   "source_seen": "2027-01-01T09:51:51.521Z",
    "sqft": 1435,
    "status": "Active",
    "street": "1539 Kentwood Cir",
@@ -1382,7 +1396,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 15,
+   "days_on_market": 16,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-17T17:15:22Z",
@@ -1390,7 +1404,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.73888,
    "listed_date": "2026-12-17",
    "listing_office": "EXP Realty LLC",
@@ -1413,7 +1427,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T06:59:09.989Z",
+   "source_seen": "2027-01-01T07:10:18.610Z",
    "sqft": 1130,
    "status": "Active",
    "street": "1555 Highland Ave",
@@ -1426,7 +1440,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 155,
+   "days_on_market": 156,
    "eligible": true,
    "events": [
     {
@@ -1444,7 +1458,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.704027,
    "listed_date": "2026-07-30",
    "listing_office": "The Boulevard Company, LLC",
@@ -1468,7 +1482,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:01:41.324Z",
+   "source_seen": "2027-01-01T09:58:52.035Z",
    "sqft": 2450,
    "status": "Active",
    "street": "1617 Secessionville Rd",
@@ -1481,7 +1495,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 106,
+   "days_on_market": 107,
    "eligible": true,
    "events": [
     {
@@ -1500,7 +1514,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.742334,
    "listed_date": "2026-09-17",
    "listing_office": "Modern + Main Realty",
@@ -1524,7 +1538,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:36:38.334Z",
+   "source_seen": "2027-01-01T09:35:33.812Z",
    "sqft": 1848,
    "status": "Active",
    "street": "1618 Patterson Ave",
@@ -1537,7 +1551,7 @@
    "baths": 4,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 28,
+   "days_on_market": 29,
    "eligible": true,
    "events": [
     {
@@ -1555,7 +1569,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.706161,
    "listed_date": "2026-12-04",
    "listing_office": "Abode Real Estate Group LLC",
@@ -1579,7 +1593,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T07:43:23.480Z",
+   "source_seen": "2027-01-01T07:50:40.670Z",
    "sqft": 2069,
    "status": "Active",
    "street": "1619 Cuffy Ln",
@@ -1592,7 +1606,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 287,
+   "days_on_market": 288,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -1600,7 +1614,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.688532,
    "listed_date": "2026-03-20",
    "listing_office": "EXP Realty LLC",
@@ -1623,7 +1637,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:14:29.447Z",
+   "source_seen": "2027-01-01T10:10:25.740Z",
    "sqft": 1120,
    "status": "Active",
    "street": "1626 Wigeon Ln",
@@ -1636,7 +1650,7 @@
    "baths": 4,
    "beds": 6,
    "city": "Charleston",
-   "days_on_market": 231,
+   "days_on_market": 232,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -1645,7 +1659,7 @@
     "Outside James Island and Folly Beach",
     "Lot too small for a usable yard"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.789852,
    "listed_date": "2026-05-15",
    "listing_office": "AgentOwned Realty CO.",
@@ -1668,7 +1682,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:08:26.977Z",
+   "source_seen": "2027-01-01T10:04:57.116Z",
    "sqft": 2256,
    "status": "Active",
    "street": "166 President St",
@@ -1683,7 +1697,14 @@
    "city": "Charleston",
    "days_on_market": 11,
    "eligible": false,
-   "events": [],
+   "events": [
+    {
+     "alerted": true,
+     "date": "2027-01-01",
+     "type": "off_market",
+     "was_on_list": false
+    }
+   ],
    "first_seen": "2026-12-19T15:57:18Z",
    "hoa_fee": null,
    "ineligible_reasons": [
@@ -1696,7 +1717,7 @@
    "listing_type": "Standard",
    "lon": -79.968914,
    "lot_sqft": 14810,
-   "missed_runs": 1,
+   "missed_runs": 2,
    "mls_name": "CHSRegionalMLS",
    "mls_number": "26032760",
    "mls_numbers": [
@@ -1714,9 +1735,9 @@
    "source": "RentCast",
    "source_seen": "2026-12-28T05:02:45.442Z",
    "sqft": 1690,
-   "status": "Active",
+   "status": "Off market",
    "street": "1730 Lady Ashley St",
-   "tracking": "stale",
+   "tracking": "off_market",
    "year_built": 1956,
    "zip": "29412"
   },
@@ -1787,7 +1808,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 132,
+   "days_on_market": 133,
    "eligible": false,
    "events": [
     {
@@ -1852,6 +1873,13 @@
      "from": 590000,
      "to": 585000,
      "type": "price_drop"
+    },
+    {
+     "alerted": true,
+     "date": "2027-01-01",
+     "from": 585000,
+     "to": 590000,
+     "type": "price_increase"
     }
    ],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -1859,22 +1887,22 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.730586,
    "listed_date": "2026-08-22",
-   "listing_office": "Listwithfreedom.Com, Inc.",
+   "listing_office": "ListWithFreedom.com Inc",
    "listing_type": "Standard",
    "lon": -79.972167,
    "lot_sqft": 11326,
    "missed_runs": 0,
-   "mls_name": "CHSRegionalMLS",
-   "mls_number": "26023921",
+   "mls_name": "MyStateMLS",
+   "mls_number": "11947541",
    "mls_numbers": [
     "11947541",
     "26023921"
    ],
    "original_price": 590000,
-   "price": 585000,
+   "price": 590000,
    "price_history": [
     {
      "date": "2026-12-14",
@@ -1915,12 +1943,16 @@
     {
      "date": "2026-12-30",
      "price": 585000
+    },
+    {
+     "date": "2027-01-01",
+     "price": 590000
     }
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.107Z",
-   "sqft": 1334,
+   "source_seen": "2027-01-01T09:51:51.525Z",
+   "sqft": 1340,
    "status": "Active",
    "street": "1774 N Mayflower Dr",
    "tracking": "active",
@@ -1932,7 +1964,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 4,
+   "days_on_market": 5,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-29T18:56:38Z",
@@ -1940,7 +1972,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.744746,
    "listed_date": "2026-12-28",
    "listing_office": "JPAR Magnolia Group",
@@ -1963,7 +1995,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.137Z",
+   "source_seen": "2027-01-01T06:04:33.280Z",
    "sqft": 957,
    "status": "Active",
    "street": "1905 Central Park Rd",
@@ -2027,7 +2059,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Johns Island",
-   "days_on_market": 37,
+   "days_on_market": 38,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-29T18:56:38Z",
@@ -2036,7 +2068,7 @@
     "Outside price range",
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.725024,
    "listed_date": "2026-11-25",
    "listing_office": "Dunes Properties of Charleston Inc",
@@ -2059,7 +2091,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T07:43:23.556Z",
+   "source_seen": "2027-01-01T08:19:41.163Z",
    "sqft": 2760,
    "status": "Active",
    "street": "2120 Arthur Rose Ln",
@@ -2072,7 +2104,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 149,
+   "days_on_market": 150,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -2080,7 +2112,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.758885,
    "listed_date": "2026-08-05",
    "listing_office": "Maven Realty",
@@ -2103,7 +2135,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.183Z",
+   "source_seen": "2027-01-01T09:51:51.581Z",
    "sqft": 1404,
    "status": "Active",
    "street": "2128 Golfview Dr",
@@ -2167,7 +2199,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Johns Island",
-   "days_on_market": 175,
+   "days_on_market": 176,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -2175,7 +2207,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.733521,
    "listed_date": "2026-07-10",
    "listing_office": "Agentowned Charleston Group",
@@ -2198,7 +2230,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:01:41.397Z",
+   "source_seen": "2027-01-01T09:58:52.085Z",
    "sqft": 2184,
    "status": "Active",
    "street": "2409 Georgia Guard Dr",
@@ -2211,7 +2243,7 @@
    "baths": 2.5,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 129,
+   "days_on_market": 130,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -2219,7 +2251,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.760494,
    "listed_date": "2026-08-25",
    "listing_office": "The Firm Real Estate Company",
@@ -2243,7 +2275,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.103Z",
+   "source_seen": "2027-01-01T09:51:51.503Z",
    "sqft": 2106,
    "status": "Active",
    "street": "241 Woodland Shores Rd",
@@ -2256,7 +2288,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Johns Island",
-   "days_on_market": 48,
+   "days_on_market": 49,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -2264,7 +2296,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.732317,
    "listed_date": "2026-11-14",
    "listing_office": "Matt O'Neill Real Estate",
@@ -2287,7 +2319,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:38:40.355Z",
+   "source_seen": "2027-01-01T08:41:51.463Z",
    "sqft": 2051,
    "status": "Active",
    "street": "2540 Private Lefler Dr",
@@ -2300,7 +2332,7 @@
    "baths": 3,
    "beds": 3,
    "city": "Johns Island",
-   "days_on_market": 230,
+   "days_on_market": 231,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -2308,7 +2340,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.72683,
    "listed_date": "2026-05-16",
    "listing_office": "Brand Name Real Estate",
@@ -2331,7 +2363,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:08:26.974Z",
+   "source_seen": "2027-01-01T10:04:57.112Z",
    "sqft": 2271,
    "status": "Active",
    "street": "2627 Starfish Dr",
@@ -2344,7 +2376,7 @@
    "baths": 3,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 141,
+   "days_on_market": 142,
    "eligible": true,
    "events": [
     {
@@ -2362,7 +2394,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.756599,
    "listed_date": "2026-08-13",
    "listing_office": "EXP Realty LLC",
@@ -2386,7 +2418,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.137Z",
+   "source_seen": "2027-01-01T09:51:51.527Z",
    "sqft": 2116,
    "status": "Active",
    "street": "27 Westside Dr",
@@ -2399,7 +2431,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Johns Island",
-   "days_on_market": 87,
+   "days_on_market": 88,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -2408,7 +2440,7 @@
     "Living area too small",
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.702267,
    "listed_date": "2026-10-06",
    "listing_office": "Carolina One Real Estate",
@@ -2431,7 +2463,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:25:36.478Z",
+   "source_seen": "2027-01-01T09:25:22.411Z",
    "sqft": 1446,
    "status": "Active",
    "street": "2782 Evans Way",
@@ -2444,7 +2476,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 24,
+   "days_on_market": 25,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -2452,7 +2484,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.757589,
    "listed_date": "2026-12-08",
    "listing_office": "Keller Williams Realty Charleston",
@@ -2475,7 +2507,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T06:59:10.056Z",
+   "source_seen": "2027-01-01T07:10:18.698Z",
    "sqft": 1280,
    "status": "Active",
    "street": "290 Stefan Dr",
@@ -2488,7 +2520,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 32,
+   "days_on_market": 33,
    "eligible": true,
    "events": [
     {
@@ -2507,7 +2539,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.7298853,
    "listed_date": "2026-11-30",
    "listing_office": null,
@@ -2528,7 +2560,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T07:43:23.538Z",
+   "source_seen": "2027-01-01T07:50:40.728Z",
    "sqft": 2096,
    "status": "Active",
    "street": "295 Rebel Kat Ct",
@@ -2541,7 +2573,7 @@
    "baths": 3,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 12,
+   "days_on_market": 13,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -2549,7 +2581,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.706574,
    "listed_date": "2026-12-20",
    "listing_office": null,
@@ -2570,7 +2602,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.211Z",
+   "source_seen": "2027-01-01T06:04:33.314Z",
    "sqft": 2437,
    "status": "Active",
    "street": "307 Papa Charlie Way",
@@ -2583,7 +2615,7 @@
    "baths": 3.5,
    "beds": 4,
    "city": "Johns Island",
-   "days_on_market": 2,
+   "days_on_market": 3,
    "eligible": false,
    "events": [
     {
@@ -2599,7 +2631,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.7252701,
    "listed_date": "2026-12-30",
    "listing_office": null,
@@ -2624,7 +2656,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.161Z",
+   "source_seen": "2027-01-01T06:04:33.264Z",
    "sqft": 2533,
    "status": "Active",
    "street": "3166 Vanessa Lynne Ln",
@@ -2637,7 +2669,7 @@
    "baths": 3.5,
    "beds": 4,
    "city": "Johns Island",
-   "days_on_market": 13,
+   "days_on_market": 14,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-19T15:57:18Z",
@@ -2645,7 +2677,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.678898,
    "listed_date": "2026-12-19",
    "listing_office": "Carolina One Real Estate",
@@ -2668,7 +2700,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.216Z",
+   "source_seen": "2027-01-01T06:04:33.319Z",
    "sqft": 2662,
    "status": "Active",
    "street": "3276 River Rd",
@@ -2681,7 +2713,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 107,
+   "days_on_market": 108,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -2689,7 +2721,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.754863,
    "listed_date": "2026-09-16",
    "listing_office": "Better Homes And Gardens Real Estate Palmetto",
@@ -2712,7 +2744,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:36:38.337Z",
+   "source_seen": "2027-01-01T09:35:33.816Z",
    "sqft": 1320,
    "status": "Active",
    "street": "428 Riverland Dr",
@@ -2725,7 +2757,7 @@
    "baths": 3.5,
    "beds": 4,
    "city": "Johns Island",
-   "days_on_market": 3,
+   "days_on_market": 4,
    "eligible": false,
    "events": [
     {
@@ -2745,7 +2777,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.679565,
    "listed_date": "2026-12-29",
    "listing_office": "NextHome The Agency Group",
@@ -2769,7 +2801,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.145Z",
+   "source_seen": "2027-01-01T06:04:33.274Z",
    "sqft": 3244,
    "status": "Active",
    "street": "4336 John Hatch Dr",
@@ -2782,7 +2814,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Folly Beach",
-   "days_on_market": 147,
+   "days_on_market": 148,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -2790,7 +2822,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.669223,
    "listed_date": "2026-08-07",
    "listing_office": "Dunes Properties of Charleston Inc",
@@ -2813,7 +2845,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:54:15.173Z",
+   "source_seen": "2027-01-01T09:51:51.571Z",
    "sqft": 1484,
    "status": "Active",
    "street": "47 W Mariners Cay Dr",
@@ -2826,7 +2858,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Johns Island",
-   "days_on_market": 45,
+   "days_on_market": 46,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -2834,7 +2866,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.6946999,
    "listed_date": "2026-11-17",
    "listing_office": null,
@@ -2855,7 +2887,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:14:36.397Z",
+   "source_seen": "2027-01-01T08:41:51.480Z",
    "sqft": 2506,
    "status": "Active",
    "street": "5054 Hut Creek Rd",
@@ -2868,7 +2900,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 29,
+   "days_on_market": 30,
    "eligible": false,
    "events": [
     {
@@ -2885,7 +2917,7 @@
     "Living area too small",
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.776772,
    "listed_date": "2026-12-03",
    "listing_office": "Maven Realty",
@@ -2912,7 +2944,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T07:43:23.505Z",
+   "source_seen": "2027-01-01T07:50:40.684Z",
    "sqft": 1446,
    "status": "Active",
    "street": "51 Colleton Dr",
@@ -2925,7 +2957,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Johns Island",
-   "days_on_market": 40,
+   "days_on_market": 41,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -2933,7 +2965,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.69389,
    "listed_date": "2026-11-22",
    "listing_office": null,
@@ -2954,7 +2986,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:14:36.328Z",
+   "source_seen": "2027-01-01T08:19:41.185Z",
    "sqft": 2356,
    "status": "Active",
    "street": "5125 Hut Creek Rd",
@@ -2967,7 +2999,7 @@
    "baths": 3.5,
    "beds": 4,
    "city": "Johns Island",
-   "days_on_market": 21,
+   "days_on_market": 22,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-12T15:33:56Z",
@@ -2975,7 +3007,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.6940642,
    "listed_date": "2026-12-11",
    "listing_office": null,
@@ -2996,7 +3028,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T06:59:10.029Z",
+   "source_seen": "2027-01-01T07:10:18.652Z",
    "sqft": 2553,
    "status": "Active",
    "street": "5129 Hut Creek Rd",
@@ -3183,7 +3215,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 32,
+   "days_on_market": 33,
    "eligible": true,
    "events": [
     {
@@ -3202,7 +3234,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.735217,
    "listed_date": "2026-11-30",
    "listing_office": "The Pulse Charleston",
@@ -3226,7 +3258,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T07:43:23.535Z",
+   "source_seen": "2027-01-01T07:50:40.725Z",
    "sqft": 1762,
    "status": "Active",
    "street": "55 Held Cir",
@@ -3300,7 +3332,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 11,
+   "days_on_market": 12,
    "eligible": true,
    "events": [
     {
@@ -3319,7 +3351,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.74727,
    "listed_date": "2026-12-21",
    "listing_office": "J Hancock Real Estate",
@@ -3343,7 +3375,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.202Z",
+   "source_seen": "2027-01-01T06:04:33.297Z",
    "sqft": 1810,
    "status": "Active",
    "street": "693 Gregg Dr",
@@ -3356,7 +3388,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Johns Island",
-   "days_on_market": 11,
+   "days_on_market": 12,
    "eligible": false,
    "events": [
     {
@@ -3372,7 +3404,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.6939101,
    "listed_date": "2026-12-21",
    "listing_office": null,
@@ -3397,7 +3429,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.206Z",
+   "source_seen": "2027-01-01T06:04:33.301Z",
    "sqft": 2506,
    "status": "Active",
    "street": "7006 Alpine Bay Ln",
@@ -3410,7 +3442,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 44,
+   "days_on_market": 45,
    "eligible": false,
    "events": [
     {
@@ -3426,7 +3458,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.7499494,
    "listed_date": "2026-11-18",
    "listing_office": null,
@@ -3451,7 +3483,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:14:36.378Z",
+   "source_seen": "2027-01-01T08:19:41.202Z",
    "sqft": 1596,
    "status": "Active",
    "street": "703 Minton Rd",
@@ -3464,7 +3496,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 184,
+   "days_on_market": 185,
    "eligible": false,
    "events": [
     {
@@ -3480,7 +3512,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.742779,
    "listed_date": "2026-07-01",
    "listing_office": "Carolina One Real Estate",
@@ -3507,7 +3539,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:01:41.423Z",
+   "source_seen": "2027-01-01T09:58:52.135Z",
    "sqft": 1462,
    "status": "Active",
    "street": "710 Riverland Dr",
@@ -3520,7 +3552,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 6,
+   "days_on_market": 7,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -3528,7 +3560,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.7506267,
    "listed_date": "2026-12-26",
    "listing_office": null,
@@ -3549,7 +3581,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.156Z",
+   "source_seen": "2027-01-01T06:04:33.343Z",
    "sqft": 2454,
    "status": "Active",
    "street": "721 Minton Rd",
@@ -3562,7 +3594,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 155,
+   "days_on_market": 156,
    "eligible": true,
    "events": [
     {
@@ -3581,7 +3613,7 @@
    },
    "hoa_fee": null,
    "ineligible_reasons": [],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.736174,
    "listed_date": "2026-07-30",
    "listing_office": "Carolina One Real Estate",
@@ -3605,7 +3637,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:01:41.341Z",
+   "source_seen": "2027-01-01T09:51:51.603Z",
    "sqft": 2179,
    "status": "Active",
    "street": "728 Gilmore Ct",
@@ -3670,7 +3702,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "James Island",
-   "days_on_market": 10,
+   "days_on_market": 11,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -3678,7 +3710,7 @@
    "ineligible_reasons": [
     "Outside price range"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.7502064,
    "listed_date": "2026-12-22",
    "listing_office": null,
@@ -3699,7 +3731,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.236Z",
+   "source_seen": "2027-01-01T06:04:33.366Z",
    "sqft": 2506,
    "status": "Active",
    "street": "750 Minton Rd",
@@ -3712,7 +3744,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 67,
+   "days_on_market": 68,
    "eligible": false,
    "events": [
     {
@@ -3728,7 +3760,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.742016,
    "listed_date": "2026-10-26",
    "listing_office": "Keller Williams Realty Charleston",
@@ -3755,7 +3787,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:57:39.522Z",
+   "source_seen": "2027-01-01T08:59:24.349Z",
    "sqft": 1147,
    "status": "Active",
    "street": "760 Jordan St",
@@ -3768,7 +3800,7 @@
    "baths": 2.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 14,
+   "days_on_market": 15,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-18T16:50:52Z",
@@ -3777,7 +3809,7 @@
     "Outside price range",
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.749805,
    "listed_date": "2026-12-18",
    "listing_office": null,
@@ -3798,7 +3830,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T05:45:29.231Z",
+   "source_seen": "2027-01-01T07:10:18.605Z",
    "sqft": 1596,
    "status": "Active",
    "street": "761 Minton Rd",
@@ -3965,7 +3997,7 @@
    "baths": 1.5,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 115,
+   "days_on_market": 116,
    "eligible": false,
    "events": [
     {
@@ -3981,7 +4013,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.738658,
    "listed_date": "2026-09-08",
    "listing_office": "IndigoOak - Christies International Real Estate",
@@ -4008,7 +4040,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:45:58.342Z",
+   "source_seen": "2027-01-01T09:44:14.653Z",
    "sqft": 1648,
    "status": "Active",
    "street": "818 W Madison Ave",
@@ -4072,7 +4104,7 @@
    "baths": 2,
    "beds": 4,
    "city": "Charleston",
-   "days_on_market": 91,
+   "days_on_market": 92,
    "eligible": false,
    "events": [
     {
@@ -4088,7 +4120,7 @@
    "ineligible_reasons": [
     "Outside James Island and Folly Beach"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.788378,
    "listed_date": "2026-10-02",
    "listing_office": "Sweetgrass Realty Group",
@@ -4115,7 +4147,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T09:25:36.521Z",
+   "source_seen": "2027-01-01T09:25:22.491Z",
    "sqft": 1800,
    "status": "Active",
    "street": "9 Ashton St",
@@ -4128,7 +4160,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 45,
+   "days_on_market": 46,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -4136,7 +4168,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.736159,
    "listed_date": "2026-11-17",
    "listing_office": "Maven Realty",
@@ -4159,7 +4191,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T08:14:36.392Z",
+   "source_seen": "2027-01-01T08:19:41.281Z",
    "sqft": 1412,
    "status": "Active",
    "street": "909 Hood St",
@@ -4233,7 +4265,7 @@
    "baths": 2,
    "beds": 3,
    "city": "Charleston",
-   "days_on_market": 177,
+   "days_on_market": 178,
    "eligible": false,
    "events": [],
    "first_seen": "2026-12-14T02:33:47Z",
@@ -4241,7 +4273,7 @@
    "ineligible_reasons": [
     "Living area too small"
    ],
-   "last_verified": "2026-12-31T18:53:06Z",
+   "last_verified": "2027-01-01T18:55:32Z",
    "lat": 32.721302,
    "listed_date": "2026-07-08",
    "listing_office": "Carolina One Real Estate - Long Point Road",
@@ -4264,7 +4296,7 @@
    ],
    "property_type": "Single Family",
    "source": "RentCast",
-   "source_seen": "2026-12-31T10:01:41.405Z",
+   "source_seen": "2027-01-01T09:58:52.105Z",
    "sqft": 1139,
    "status": "Active",
    "street": "995 Oakcrest Dr",
